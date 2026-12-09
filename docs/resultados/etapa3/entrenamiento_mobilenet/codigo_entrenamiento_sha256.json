@@ -1,0 +1,9 @@
+{
+  "momento": "captura durante entrenamiento; estos archivos no cambiaron desde el inicio de la corrida",
+  "archivos": {
+    "scripts/entrenar_mobilenet.py": "07484bd8b9eb6f3ee80f89b912eab3b9586041927acf2ab3db4b1acbdbc54c07",
+    "modulos/entrenamiento.py": "26e8e414b297278995af60a2bd99520d9cfae3363183e50bf660e937a0479409",
+    "modulos/lotes.py": "ec12fda354bc7f8ac3949f8b84162cab09616b7edec72f6743ae5be82f5ad87c",
+    "modulos/transferencia.py": "0d4dc09ef8334e20cd517264e1be1bd2aed254bdac04b381b8983591beded377"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sklearn_aislado": "1.8.0",
+  "fuente": "/home/fabri/Downloads/Parte2_Animals10/modelos",
+  "comparacion": {
+    "kmeans_model": {
+      "centros_dtype": "float64",
+      "max_diferencia_centros": 7.105427357601002e-15,
+      "coincidencia_csv": 1.0
+    },
+    "kmeans_codo_model": {
+      "centros_dtype": "float64",
+      "max_diferencia_centros": 2.1316282072803006e-14,
+      "coincidencia_csv": 1.0
+    },
+    "ward": {
+      "n": 5000,
+      "coincidencia_csv_en_orden_guardado": 1.0
+    }
+  }
+}

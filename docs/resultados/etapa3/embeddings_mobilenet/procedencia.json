@@ -1,0 +1,21 @@
+{
+  "tipo": "mobilenet",
+  "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150",
+  "preprocesamiento": "TensorFlow decode_jpeg RGB; resize bilinear 128x128 sin antialias; float32 /255 (CNN) o MobileNetV2 [-1,1]",
+  "capa": "embedding",
+  "pca_fit": "train",
+  "pca_origen": "ajuste nuevo train",
+  "pca_sha256": "0630d3b17d3b75cc531c2cd9a2440a5d19f21db5f126e7e98f5689b5be8b2809",
+  "dimensiones": 103,
+  "filas": "757eceba1f106ca5e866c11b5bc2e89f4e590e7f27fbaf2a4380d5686843d83c",
+  "shape": [
+    26179,
+    256
+  ],
+  "batch_size": 32,
+  "segundos_extraccion": 90.23768339399976,
+  "imagenes_por_segundo": 290.1116142986084,
+  "varianza": 0.9506292939186096,
+  "features_sha256": "34a54c355e110eb9af35f35a830ff79e8f96f6b32a496fa3df2dc2ca4cdfdfb7",
+  "metadata_sha256": "8ec34461d2df2f32261fae559b4a05fbd15ecf33c637f33c5482db5c3c0fc29b"
+}

@@ -1,0 +1,9 @@
+{
+  "n": 100,
+  "particion": "val",
+  "semilla": 42,
+  "filas_sha256": "34ab127af584bd8d3eef0786bbad7c897bab8a6eb251f9c4720cee756d25f5d6",
+  "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+  "preprocesamiento": "Pillow RGB con EXIF; perturbaciones en resolución original; resize TensorFlow bilinear",
+  "diseno": "Misma muestra y niveles predefinidos para todas las perturbaciones; sin ajuste con test"
+}

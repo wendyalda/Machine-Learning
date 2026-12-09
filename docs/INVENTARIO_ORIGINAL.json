@@ -1,0 +1,171 @@
+{
+  "commit": "5385671",
+  "archivos": [
+    {
+      "ruta": ".gitignore",
+      "bytes_commit_5385671": 293,
+      "git_blob": "5772b7dc6ba7a91653cde690414b607222f0889a"
+    },
+    {
+      "ruta": "app_no_supervisado.py",
+      "bytes_commit_5385671": 10107,
+      "git_blob": "611be880a397feb32ba0b6a6d951b3f15398539f"
+    },
+    {
+      "ruta": "app_supervisado.py",
+      "bytes_commit_5385671": 8333,
+      "git_blob": "e6157d4a2c9ee1b4c9ac8bb08060683878747d82"
+    },
+    {
+      "ruta": "artefactos/curva_accuracy.png",
+      "bytes_commit_5385671": 81118,
+      "git_blob": "337e8233c65c0c219376904f2d410a11e0e52745"
+    },
+    {
+      "ruta": "artefactos/curva_loss.png",
+      "bytes_commit_5385671": 97735,
+      "git_blob": "ea4bd53ffc8cfec713f3d1cd08545802ba42123e"
+    },
+    {
+      "ruta": "artefactos/matriz_confusion.csv",
+      "bytes_commit_5385671": 397,
+      "git_blob": "4e3fc8ce54aed82f1c1c07a88214d56585662f60"
+    },
+    {
+      "ruta": "artefactos/matriz_confusion.png",
+      "bytes_commit_5385671": 140852,
+      "git_blob": "f2088a8587a98c8bf0a2c7070c9ea171608d5c19"
+    },
+    {
+      "ruta": "artefactos/metricas_generales.csv",
+      "bytes_commit_5385671": 146,
+      "git_blob": "12579241e4e92683700364a012569b481652dbb4"
+    },
+    {
+      "ruta": "artefactos/reporte_por_clase.csv",
+      "bytes_commit_5385671": 958,
+      "git_blob": "f28d6cb35b07727a86736715e3c2be2be710aeb8"
+    },
+    {
+      "ruta": "codigo/Parte2+1.ipynb",
+      "bytes_commit_5385671": 47911,
+      "git_blob": "e133a0b8fcf3eb1d034d7cd6ba0df541d7844879"
+    },
+    {
+      "ruta": "codigo/evaluacion_cnn_animales.ipynb",
+      "bytes_commit_5385671": 247143,
+      "git_blob": "5be77b6494e46f69e01d1481d4b6c54c73cd67f8"
+    },
+    {
+      "ruta": "codigo/preprocesamiento_imagenes.ipynb",
+      "bytes_commit_5385671": 935774,
+      "git_blob": "2d8b72dcdfbae1a07fe038fd76d6936092a2a856"
+    },
+    {
+      "ruta": "datos/features_pca.csv",
+      "bytes_commit_5385671": 21098257,
+      "git_blob": "e93e8ef684e9fe9802752f11bbce2d8b04558a14"
+    },
+    {
+      "ruta": "datos/historial_entrenamiento.csv",
+      "bytes_commit_5385671": 1413,
+      "git_blob": "3cc0b8bbbe229b9b863aeac81945aa0ddf74ba96"
+    },
+    {
+      "ruta": "datos/metodo_codo.csv",
+      "bytes_commit_5385671": 423,
+      "git_blob": "d00701256896cc27f9a2e2930401327ba572ceb8"
+    },
+    {
+      "ruta": "datos/metricas_clustering.csv",
+      "bytes_commit_5385671": 1254,
+      "git_blob": "9297028681734064ba53cf253c00e644f309f513"
+    },
+    {
+      "ruta": "datos/resultados_clustering.csv",
+      "bytes_commit_5385671": 21386302,
+      "git_blob": "03dd6405b51ad86e9ac2b84e9721296fb641ccf6"
+    },
+    {
+      "ruta": "datos/test.csv",
+      "bytes_commit_5385671": 190860,
+      "git_blob": "a532aebbe7424a9ee6f5b607a4dd3adc161a7351"
+    },
+    {
+      "ruta": "datos/train.csv",
+      "bytes_commit_5385671": 1528986,
+      "git_blob": "863f57e9ccae35348cb9235f569a45ab798a9926"
+    },
+    {
+      "ruta": "datos/val.csv",
+      "bytes_commit_5385671": 190628,
+      "git_blob": "f2cb053c66f4a990635cea412ea70f44bf9944e4"
+    },
+    {
+      "ruta": "ejecutar_avance1.bat",
+      "bytes_commit_5385671": 0,
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "ruta": "ejecutar_avance2.bat",
+      "bytes_commit_5385671": 0,
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "ruta": "modelos/jerarquico_model.joblib",
+      "bytes_commit_5385671": 120631,
+      "git_blob": "7f4b9731e5c38736354c4d69515c6770ddc6fea8"
+    },
+    {
+      "ruta": "modelos/kmeans_codo_model.joblib",
+      "bytes_commit_5385671": 88147,
+      "git_blob": "a3a5924b902d44817a825dd10acf7756e62513c6"
+    },
+    {
+      "ruta": "modelos/kmeans_model.joblib",
+      "bytes_commit_5385671": 89699,
+      "git_blob": "cc30db80d6838950c26b193e5926b06b0c96316c"
+    },
+    {
+      "ruta": "modelos/pca_model.joblib",
+      "bytes_commit_5385671": 69339,
+      "git_blob": "d1ddff1cd9ddcbb7119957f6dd2fe7e8ce41ce67"
+    },
+    {
+      "ruta": "modulos/__init__.py",
+      "bytes_commit_5385671": 0,
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "ruta": "modulos/cnn_inference.py",
+      "bytes_commit_5385671": 1979,
+      "git_blob": "8440de924e04f54f71e8f50a862d57aa01f55d2b"
+    },
+    {
+      "ruta": "modulos/unsupervised_inference.py",
+      "bytes_commit_5385671": 4986,
+      "git_blob": "61f6013fa3a0bde7a0866c27dd7a00230370be1c"
+    },
+    {
+      "ruta": "modulos/visualizaciones.py",
+      "bytes_commit_5385671": 2137,
+      "git_blob": "3517df3b1c9ce2042b1c1be9408678cd2acd354f"
+    },
+    {
+      "ruta": "modulos/visualizaciones_unsupervised.py",
+      "bytes_commit_5385671": 3564,
+      "git_blob": "941be5fc8bd3307c221345b676e3fe30300563a2"
+    },
+    {
+      "ruta": "requerimientos.txt",
+      "bytes_commit_5385671": 133,
+      "git_blob": "1e7f2c0e76b51a27e4de9ebb7baa15e8b0c1ba52"
+    },
+    {
+      "ruta": "modulos/gradcacm.py",
+      "estado": "archivo del usuario sin seguimiento, conservado",
+      "bytes": 3782,
+      "sha256": "5cb908db5471246efb9aa0006d5bacd590d385628b5f57d4f6c0ced229faed42"
+    }
+  ]
+}

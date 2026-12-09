@@ -1,0 +1,83 @@
+{
+  "particiones_originales": {
+    "train": {
+      "n": 20943,
+      "filas_sha256": "08355a977c77c41939cb205c4d5ab8bb80ea6e5ed28b5d319e2c1f0a28d16845"
+    },
+    "val": {
+      "n": 2618,
+      "filas_sha256": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1"
+    },
+    "test": {
+      "n": 2618,
+      "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1"
+    }
+  },
+  "originales_conservados": {
+    "n": 21,
+    "diferencias": [],
+    "cnn_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96"
+  },
+  "Ward": {
+    "n": 5000,
+    "solo_train": true,
+    "filas_sha256": "d53c2949bbb551b92db8ed2c0d182ba0d6861c52aba32a67be1f223f77e84194"
+  },
+  "dataset_previamente_verificado": {
+    "n": 26179,
+    "informe_sha256": "4a25ded8f1cfe4cb1c1dceecd82e5a1b471c3aa1f1758c36fe03bb83c7de87b8",
+    "alcance": "Auditoría exhaustiva de etapa2 reutilizada; no se ha vuelto a decodificar cada fotografía. Duplicados aproximados pendientes."
+  },
+  "representaciones": {
+    "cnn": {
+      "filas": 26179,
+      "dimensiones": 256,
+      "pca_fit": "train",
+      "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96"
+    },
+    "mobilenet": {
+      "filas": 26179,
+      "dimensiones": 256,
+      "pca_fit": "train",
+      "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150"
+    }
+  },
+  "comparacion": {
+    "n": 2618,
+    "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1",
+    "seleccion_solo_val": true
+  },
+  "calibracion_interfaz": {
+    "cnn": {
+      "n": 2618,
+      "indicadores": [
+        "1-max_softmax",
+        "entropia",
+        "energia",
+        "distancia_centroide",
+        "distancia_vecino"
+      ],
+      "preprocesamiento": "Pillow RGB/EXIF y resize TensorFlow bilinear, igual a UI"
+    },
+    "mobilenet": {
+      "n": 2618,
+      "indicadores": [
+        "1-max_softmax",
+        "entropia",
+        "energia",
+        "distancia_centroide",
+        "distancia_vecino"
+      ],
+      "preprocesamiento": "Pillow RGB/EXIF y resize TensorFlow bilinear, igual a UI"
+    }
+  },
+  "limites": [
+    "OOD no validado: faltan 240 fotografías externas revisadas; demostración separada",
+    "Ruido excluido de métricas de agrupamiento; comparar cobertura y subconjuntos asignados",
+    "ARI/NMI/pureza posteriores al ajuste, nunca objetivos de entrenamiento",
+    "Robustez/recuperación val de etapa2 son exploratorias; comparación test de etapa3 usa condiciones fijadas, sin garantía fuera del corpus",
+    "ImageNet puede contener categorías relacionadas: transferencia con datos externos, sin afirmar entrenamiento desde cero",
+    "Falta estudiar sujetos/duplicados aproximados, varias semillas y evaluación humana de GradCAM/relevancia"
+  ],
+  "rama": "mejoras-machine-learning"
+}

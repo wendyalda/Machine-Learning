@@ -1,0 +1,13 @@
+{
+  "diferencias_metricas": {
+    "Accuracy": 0.0,
+    "Precision_macro": 0.0,
+    "Recall_macro": 0.0,
+    "F1_macro": 0.0,
+    "Loss": -2.384185791015625e-07,
+    "Precision_ponderada": 0.0,
+    "F1_ponderado": 0.0
+  },
+  "matriz_confusion_identica": true,
+  "max_diferencia_celdas": 0
+}

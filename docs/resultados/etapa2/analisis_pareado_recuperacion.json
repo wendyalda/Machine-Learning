@@ -1,0 +1,51 @@
+{
+  "semilla": 42,
+  "remuestreos": 5000,
+  "interpretacion": "Exploratorio sobre consultas val pareadas; no prueba final ni corrección por múltiples comparaciones",
+  "comparaciones": [
+    {
+      "metrica": "cosine",
+      "medida": "precision_at_k",
+      "k": 10,
+      "n": 300,
+      "diferencia_256_menos_65": 0.014666666666666668,
+      "IC95_bootstrap_percentil": [
+        -0.0003333333333333288,
+        0.029333333333333336
+      ]
+    },
+    {
+      "metrica": "euclidean",
+      "medida": "precision_at_k",
+      "k": 10,
+      "n": 300,
+      "diferencia_256_menos_65": 0.0026666666666666683,
+      "IC95_bootstrap_percentil": [
+        -0.005333333333333332,
+        0.010666666666666668
+      ]
+    },
+    {
+      "metrica": "cosine",
+      "medida": "ap_at_k",
+      "k": 20943,
+      "n": 300,
+      "diferencia_256_menos_65": 0.011873134585397934,
+      "IC95_bootstrap_percentil": [
+        0.0051418655277915455,
+        0.01942907482522886
+      ]
+    },
+    {
+      "metrica": "euclidean",
+      "medida": "ap_at_k",
+      "k": 20943,
+      "n": 300,
+      "diferencia_256_menos_65": -0.005640989795136203,
+      "IC95_bootstrap_percentil": [
+        -0.006313742519417458,
+        -0.004981721545458942
+      ]
+    }
+  ]
+}

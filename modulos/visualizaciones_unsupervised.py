@@ -1,3 +1,5 @@
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import plotly.express as px
 import plotly.graph_objects as go
@@ -28,7 +30,7 @@ def graficar_curva_codo_df(df_codo):
         fig.add_trace(go.Scatter(
             x=[7], y=[inercia_k7],
             mode='markers+text',
-            name='Codo Óptimo (k=7)',
+            name='Codo sugerido (k=7)',
             text=["  k=7 (Codo)"],
             textposition="top right",
             marker=dict(size=14, color='#2ecc71', symbol='star')
@@ -37,7 +39,7 @@ def graficar_curva_codo_df(df_codo):
     fig.update_layout(
         title="<b>Método del Codo (Elbow Method) para K-Means</b>",
         xaxis_title="Número de Clústeres (k)",
-        yaxis_title="Inercia (Suma de Distancias)",
+        yaxis_title="Inercia (suma de distancias cuadráticas)",
         template="plotly_white",
         hovermode="x unified"
     )

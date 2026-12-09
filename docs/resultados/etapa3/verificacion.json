@@ -1,0 +1,41 @@
+{
+  "fecha_local": "2026-12-08",
+  "zona": "America/La_Paz",
+  "pytest": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "49",
+    "time": "41.794",
+    "timestamp": "2026-12-08T22:04:13.669253-04:00",
+    "hostname": "archlinux"
+  },
+  "ty": "aprobado",
+  "compileall": "aprobado",
+  "git_diff_check": "aprobado",
+  "servidor_real": {
+    "paginas_distintas": 10,
+    "transiciones_ready": 22,
+    "sin_excepciones": true,
+    "incluye_foto_persistente_y_5_scores_mobile": true,
+    "servidor_temporal_detenido": true
+  },
+  "paquete": {
+    "ruta": "experimentos/AnimalLens_resultados_CPU_99aba8b899bc.zip",
+    "bytes": 132294280,
+    "sha256": "cdd357a9332a7380481fb52b5fd556ebe8e6cd61e2e2b59b6491a4a9b72b310d",
+    "archivos": 35,
+    "importacion_real": "aprobada, destino nuevo sin activar"
+  },
+  "notebook": {
+    "ruta": "codigo/AnimalLens_MobileNetV2_autonomo.ipynb",
+    "bundle_sha256": "0add1bc08f0f598aed40cfd1ff3638b97311fdaa0a20db5d20fa8ef75eab1b53",
+    "AST_y_particiones_autonomas": "aprobado",
+    "colab_remoto_ejecutado": false
+  },
+  "CNN_original_conservada": true,
+  "push_realizado": false,
+  "merge_realizado": false,
+  "limitacion_OOD": "Corpus independiente pendiente; plantilla240, sin AUROC/AUPRC inventadas"
+}

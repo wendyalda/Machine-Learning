@@ -1,0 +1,35 @@
+{
+  "uso": "Sólo validar pipeline/tiempos. No candidato entrenado para comparar accuracy.",
+  "hardware": "",
+  "sistema": "Linux-7.2.14-arch1-1-x86_64-with-glibc2.44",
+  "GPU_visibles": [],
+  "n_train_muestra": 448,
+  "n_val_muestra": 64,
+  "filas_train": "4b12ad1987529746d91dcee385f151b3d379c371868d8467de000511439f4645",
+  "filas_val": "3e598d90e53fdc332be793cfc0800b3ecf0d8e75e74ad177229465c64cbb9b93",
+  "batch_size": 32,
+  "tiempos": [
+    {
+      "fase": "congelado",
+      "pasos_medidos": 12,
+      "segundos_lote_mediana": 0.12041079899972829,
+      "imagenes_por_segundo_mediana": 265.75689444658707,
+      "estimacion_minutos_epoca_train_20943_sin_IO": 1.3134184184642237
+    },
+    {
+      "fase": "fine_tuning_20",
+      "pasos_medidos": 12,
+      "segundos_lote_mediana": 0.14531687349972344,
+      "imagenes_por_segundo_mediana": 220.20842610587064,
+      "estimacion_minutos_epoca_train_20943_sin_IO": 1.5850892092212021
+    }
+  ],
+  "segundos_carga_ImageNet": 2.6688817409994954,
+  "max_error_recarga": 0.0,
+  "RAM_pico_MiB": 2142.1796875,
+  "CNN_original_conservada": true,
+  "pipeline_fit_callbacks_validado": true,
+  "BN_conservada": true,
+  "limitaciones_estimacion": "Tiempos de lotes calientes sin decodificación, validación ni guardado. No es duración observada de épocas completas.",
+  "Colab": "No medido; repetir el mismo benchmark en la GPU asignada para comparar."
+}

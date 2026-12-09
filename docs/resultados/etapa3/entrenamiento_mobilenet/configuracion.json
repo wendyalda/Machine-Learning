@@ -1,0 +1,44 @@
+{
+  "epochs": 20,
+  "fine_tune": 20,
+  "fine_epochs": 5,
+  "batch_size": 32,
+  "semilla": 42,
+  "pesos": "ImageNet",
+  "preprocesamiento": "TensorFlow RGB bilinear 128; MobileNetV2 [-1,1]",
+  "lr_congelado": 0.001,
+  "lr_fine_tuning": 1e-05,
+  "clases": [
+    "Perro",
+    "Caballo",
+    "Elefante",
+    "Mariposa",
+    "Gallina",
+    "Gato",
+    "Vaca",
+    "Oveja",
+    "Araña",
+    "Ardilla"
+  ],
+  "clases_origen": [
+    "cane",
+    "cavallo",
+    "elefante",
+    "farfalla",
+    "gallina",
+    "gatto",
+    "mucca",
+    "pecora",
+    "ragno",
+    "scoiattolo"
+  ],
+  "particiones": {
+    "train": "08355a977c77c41939cb205c4d5ab8bb80ea6e5ed28b5d319e2c1f0a28d16845",
+    "val": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1"
+  },
+  "manifiestos_sha256": {
+    "train": "706e23ee5a9c883ae57e196ae5c4b58482a17d181d8679727572dad891897e87",
+    "val": "64cedd737ad0c552180a29dc3323d661ff8ffc14d2e316191da9fc72452e4387",
+    "test": "e26c4653b26b111cd3aed57105cd94ab65d8681d20b22a627894c205130572ee"
+  }
+}

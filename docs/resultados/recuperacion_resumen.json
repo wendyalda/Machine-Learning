@@ -1,0 +1,11 @@
+{
+  "particion": "val",
+  "n": 100,
+  "k": 10,
+  "espacio": "PCA65",
+  "metrica": "cosine",
+  "precision_at_k": 0.635,
+  "recall_at_k": 0.0029223449179689763,
+  "mAP_at_k_truncada": 0.0024802672374081643,
+  "consulta_ms_media": 10.613306620002732
+}

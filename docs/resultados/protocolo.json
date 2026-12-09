@@ -1,0 +1,20 @@
+{
+  "semilla": 42,
+  "train_n": 1500,
+  "val_n": 100,
+  "train_filas_sha256": "13eb2eb0c84c09f3d8ee691865ea1ab8af01e7dfe15553e3bf983566139aff6b",
+  "val_filas_sha256": "34ab127af584bd8d3eef0786bbad7c897bab8a6eb251f9c4720cee756d25f5d6",
+  "espacio_ajuste": "65 componentes PCA históricas, euclidiano sin escalado adicional",
+  "seleccion": "sensibilidad exploratoria en train/val; sin consulta de prueba",
+  "Ward_HDBSCAN": "transductivos, métricas sólo en muestra train; sin predict inventado",
+  "reproduccion_artefactos": {
+    "kmeans_model.joblib": {
+      "coincidencia_csv": 1.0,
+      "n": 1500
+    },
+    "kmeans_codo_model.joblib": {
+      "coincidencia_csv": 1.0,
+      "n": 1500
+    }
+  }
+}

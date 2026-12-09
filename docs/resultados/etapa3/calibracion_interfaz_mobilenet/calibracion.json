@@ -1,0 +1,70 @@
+{
+  "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150",
+  "n": 2618,
+  "indicadores": {
+    "1-max_softmax": {
+      "indicador": "1-max_softmax",
+      "advertencia": 0.09745246171951294,
+      "rechazo": 0.308498740196228,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "entropia": {
+      "indicador": "entropia",
+      "advertencia": 0.37869721364786285,
+      "rechazo": 0.7304531400616587,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "energia": {
+      "indicador": "energia",
+      "advertencia": -6.765986170816236,
+      "rechazo": -5.374073238802063,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "distancia_centroide": {
+      "indicador": "distancia_centroide",
+      "advertencia": 17.148866653442383,
+      "rechazo": 18.65848159790039,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "distancia_vecino": {
+      "indicador": "distancia_vecino",
+      "advertencia": 10.768632888793945,
+      "rechazo": 11.522279739379883,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    }
+  },
+  "preprocesamiento": "Pillow RGB/EXIF y resize TensorFlow bilinear, igual a UI",
+  "test_consultado": false,
+  "OOD_evaluado": false,
+  "referencia_geometrica": "train, PCA original para CNN / PCA train para MobileNetV2"
+}

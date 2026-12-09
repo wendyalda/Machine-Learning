@@ -1,0 +1,62 @@
+{
+  "versiones": {
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "scikit-learn": "1.6.1",
+    "streamlit": "1.68.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "Pillow": "13.0.0",
+    "joblib": "1.6.0",
+    "plotly": "7.2.0",
+    "umap-learn": "0.5.7"
+  },
+  "rama": "mejoras-machine-learning",
+  "commit": "5385671df49e973e5fb1ed39308a65b310c2029a",
+  "dataset": null,
+  "particiones": {
+    "train": 20943,
+    "val": 2618,
+    "test": 2618
+  },
+  "features": {
+    "filas": 26179,
+    "componentes": 65
+  },
+  "CNN": {
+    "sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+    "parametros": 1423306,
+    "smoke_sintetico": [
+      0.007388001307845116,
+      0.0004661636194214225,
+      0.003302434692159295,
+      0.0012704512337222695,
+      0.0027755743358284235,
+      0.9448267221450806,
+      0.00032852269941940904,
+      0.0014093760401010513,
+      0.03450728952884674,
+      0.003725414862856269
+    ],
+    "suma": 0.9999999504652806,
+    "embedding": [
+      1,
+      256
+    ]
+  },
+  "inferencia_no_supervisada": {
+    "cluster_k10": 1,
+    "cluster_k7": 3,
+    "pca_shape": [
+      1,
+      65
+    ]
+  },
+  "joblib": {
+    "jerarquico_model.joblib": "AgglomerativeClustering",
+    "kmeans_codo_model.joblib": "KMeans",
+    "kmeans_model.joblib": "KMeans",
+    "pca_model.joblib": "PCA"
+  },
+  "advertencias_joblib": []
+}

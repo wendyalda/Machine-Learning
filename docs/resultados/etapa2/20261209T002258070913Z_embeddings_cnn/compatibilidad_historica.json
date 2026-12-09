@@ -1,0 +1,30 @@
+{
+  "n": 26179,
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "max_error_absoluto_PCA": 7.908447265947416e-06,
+  "rmse_PCA": 1.7626255417190371e-07,
+  "PCA_allclose": true,
+  "pca_n_samples": 20943,
+  "max_error_media_train": 1.1920928955078125e-07,
+  "clustering": {
+    "kmeans_model.joblib": {
+      "coincidencia": 1.0,
+      "diferencias": 0,
+      "por_particion": {
+        "train": 1.0,
+        "val": 1.0,
+        "test": 1.0
+      }
+    },
+    "kmeans_codo_model.joblib": {
+      "coincidencia": 1.0,
+      "diferencias": 0,
+      "por_particion": {
+        "train": 1.0,
+        "val": 1.0,
+        "test": 1.0
+      }
+    }
+  }
+}

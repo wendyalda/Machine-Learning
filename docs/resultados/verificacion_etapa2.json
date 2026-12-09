@@ -1,0 +1,29 @@
+{
+  "fecha_local": "2026-12-08",
+  "zona_horaria": "America/La_Paz",
+  "rama": "mejoras-machine-learning",
+  "pytest": {
+    "comando": ".venv/bin/python -m pytest -q",
+    "aprobadas": 37,
+    "omitidas": 0,
+    "duracion_segundos": 31.57,
+    "advertencias": "3 FutureWarning UMAP 0.5.7 / sklearn 1.6.1"
+  },
+  "tipos": {
+    "resultado": "All checks passed!",
+    "comando": ".venv/bin/ty check app.py app_pages modulos scripts app_supervisado.py app_no_supervisado.py"
+  },
+  "sintaxis": {
+    "exit_code": 0,
+    "comando": ".venv/bin/python -m compileall -q app.py app_pages modulos scripts tests"
+  },
+  "git_diff_check": "sin incidencias",
+  "originales": "CNN, cuatro Joblib, CSV, artefactos, tres notebooks iniciales y gradcacm.py conservados por comparación de hashes",
+  "dataset": "26179 fotografías verificadas; ZIP original local sin nueva descarga; ignorado en Git",
+  "streamlit": "Diez páginas ready, ocho fotografías reales en ranking; uploads reales y consulta renombrada verificados con AppTest",
+  "modelo_MobileNetV2": "Benchmark validado; no candidato completo ni comparación de accuracy",
+  "Colab": "No medido",
+  "OOD": "Calibración ID disponible; corpus OOD independiente pendiente",
+  "push": false,
+  "merge": false
+}

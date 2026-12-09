@@ -1,0 +1,10 @@
+{
+  "criterio": "menor val_loss entre mejores checkpoints de ambas fases",
+  "val_loss": {
+    "congelado": 0.16020752489566803,
+    "fine_tuning": 0.14649489521980286
+  },
+  "fase_elegida": "fine_tuning",
+  "test_consultado": false,
+  "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150"
+}

@@ -1,0 +1,65 @@
+{
+  "verificaciones": [
+    {
+      "pagina": "El proyecto",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Clasificación y evaluación",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Espacio de características",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Comparar agrupamientos",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Grad-CAM",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Robustez",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Similitud visual",
+      "status": "ready",
+      "imagenes": 8,
+      "excepciones": []
+    },
+    {
+      "pagina": "Imágenes desconocidas",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Diagnóstico de errores",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    },
+    {
+      "pagina": "Experimentos y metodología",
+      "status": "ready",
+      "imagenes": 0,
+      "excepciones": []
+    }
+  ],
+  "upload": "Verificado con AppTest y foto real; agent API no admite uploads"
+}

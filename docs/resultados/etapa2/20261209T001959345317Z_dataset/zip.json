@@ -1,0 +1,13 @@
+{
+  "bytes": 614087302,
+  "sha256": "7cc26ac33a558a3c1e5ab536c1a29e597b48c197e7ed820eb83dc3721f4cfff6",
+  "md5": "ad6bbe93d4544a3a5d53dd075a4003b8",
+  "entradas": 26180,
+  "bytes_descomprimidos": 614352711,
+  "raices": [
+    "raw-img",
+    "translate.py"
+  ],
+  "crc": "correcto",
+  "origen": "https://drive.google.com/file/d/1fIXSMdMmoJgKjM5jlEHigflY2kEx3gWY/view"
+}

@@ -1,0 +1,15 @@
+{
+  "semilla": 42,
+  "espacio": "PCA65 regenerado desde fotos con CNN y PCA originales",
+  "silhouette_sample_max": 10000,
+  "dtype": "float64 como notebook 03",
+  "n_registros": 11,
+  "Ward_train_n": 5000,
+  "segundos_metricas_clustering": 4.7225465060000715,
+  "max_diferencias": {
+    "silhouette": 6.534831009652464e-10,
+    "davies_bouldin": 4.0326559869185985e-09,
+    "ARI": 0.0,
+    "NMI": 0.0
+  }
+}

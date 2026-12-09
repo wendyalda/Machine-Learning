@@ -1,0 +1,21 @@
+{
+  "tipo": "cnn",
+  "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+  "preprocesamiento": "TensorFlow decode_jpeg RGB; resize bilinear 128x128 sin antialias; float32 /255 (CNN) o MobileNetV2 [-1,1]",
+  "capa": "dense_2",
+  "pca_fit": "train",
+  "pca_origen": "histórico conservado",
+  "pca_sha256": "df46483eaa030e6110c560c3443fc9e1c12ba3e631ce6ab5eebcf237e2ee6e31",
+  "dimensiones": 65,
+  "filas": "757eceba1f106ca5e866c11b5bc2e89f4e590e7f27fbaf2a4380d5686843d83c",
+  "shape": [
+    26179,
+    256
+  ],
+  "batch_size": 32,
+  "segundos_extraccion": 48.70899784000085,
+  "imagenes_por_segundo": 537.4571672772388,
+  "varianza": 0.9510650038719177,
+  "features_sha256": "7371b8d329f7c51165672315163aa773e1728469e4ad922370529ce954acd359",
+  "metadata_sha256": "8ec34461d2df2f32261fae559b4a05fbd15ecf33c637f33c5482db5c3c0fc29b"
+}

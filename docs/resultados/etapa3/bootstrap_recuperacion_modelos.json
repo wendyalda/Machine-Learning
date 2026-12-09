@@ -1,0 +1,51 @@
+{
+  "semilla": 42,
+  "remuestreos": 5000,
+  "exploratorio_sin_correccion_multiple": true,
+  "comparaciones": [
+    {
+      "metrica": "cosine",
+      "k": 10,
+      "medida": "precision_at_k",
+      "diferencia_mobile_menos_cnn": 0.326,
+      "IC95_bootstrap": [
+        0.28400000000000003,
+        0.36766666666666664
+      ],
+      "n": 300
+    },
+    {
+      "metrica": "euclidean",
+      "k": 10,
+      "medida": "precision_at_k",
+      "diferencia_mobile_menos_cnn": 0.36266666666666664,
+      "IC95_bootstrap": [
+        0.32166666666666666,
+        0.40199999999999997
+      ],
+      "n": 300
+    },
+    {
+      "metrica": "cosine",
+      "k": 20943,
+      "medida": "ap_at_k",
+      "diferencia_mobile_menos_cnn": 0.4556061386891026,
+      "IC95_bootstrap": [
+        0.4250213991142347,
+        0.48399156695238915
+      ],
+      "n": 300
+    },
+    {
+      "metrica": "euclidean",
+      "k": 20943,
+      "medida": "ap_at_k",
+      "diferencia_mobile_menos_cnn": 0.4741951172946956,
+      "IC95_bootstrap": [
+        0.44463944485728274,
+        0.5031833374944636
+      ],
+      "n": 300
+    }
+  ]
+}

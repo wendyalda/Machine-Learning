@@ -1,0 +1,8 @@
+{
+  "semilla": 42,
+  "consultas": "300 test iguales en todas las condiciones",
+  "galeria": "20943 train",
+  "auto_recuperacion": "Exclusión por identidad de ruta y, si existe, SHA256 de contenido",
+  "AP": "Ranking completo (mAP)",
+  "sin_test": false
+}

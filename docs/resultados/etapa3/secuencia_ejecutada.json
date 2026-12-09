@@ -1,0 +1,235 @@
+{
+  "seleccion_modelo": {
+    "criterio": "menor val_loss entre mejores checkpoints de ambas fases",
+    "val_loss": {
+      "congelado": 0.16020752489566803,
+      "fine_tuning": 0.14649489521980286
+    },
+    "fase_elegida": "fine_tuning",
+    "test_consultado": false,
+    "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150"
+  },
+  "pasos": [
+    {
+      "comando": [
+        "-m",
+        "scripts.extraer_embeddings",
+        "--modelo",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/mobilenet_etapa3_cpu/mobilenetv2_animales.keras",
+        "--tipo",
+        "mobilenet",
+        "--output",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet",
+        "--activar"
+      ],
+      "segundos": 99.71395212700008,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.evaluar_modelo",
+        "--modelo",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/mobilenet_etapa3_cpu/mobilenetv2_animales.keras",
+        "--tipo",
+        "mobilenet",
+        "--split",
+        "test",
+        "--output",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_evaluacion_mobilenet_test"
+      ],
+      "segundos": 16.56029272699925,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_evaluacion_mobilenet_test"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.comparar_modelos",
+        "--modelo-mobile",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/mobilenet_etapa3_cpu/mobilenetv2_animales.keras",
+        "--embeddings-mobile",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet"
+      ],
+      "segundos": 7.674447453000539,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015401880716Z_comparacion_final_modelos"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.experimentos_features",
+        "--carpeta-embeddings",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet",
+        "--espacio",
+        "pca",
+        "--muestra-ward",
+        "--consultas",
+        "300"
+      ],
+      "segundos": 11.555484565998995,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015407840343Z_features"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.experimentos_features",
+        "--carpeta-embeddings",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet",
+        "--espacio",
+        "original",
+        "--muestra-ward",
+        "--consultas",
+        "300"
+      ],
+      "segundos": 20.523078782000084,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015419417158Z_features"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.experimentos_robustez",
+        "--tipo",
+        "cnn",
+        "--split",
+        "test",
+        "--compilado"
+      ],
+      "segundos": 46.971690735001175,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015441981338Z_robustez_nueve"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.evaluar_recuperacion",
+        "--tipo",
+        "cnn",
+        "--split",
+        "test"
+      ],
+      "segundos": 68.4715942340008,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015526448206Z_recuperacion_comparativa"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.evaluar_recuperacion",
+        "--tipo",
+        "cnn",
+        "--split",
+        "test",
+        "--ranking-completo"
+      ],
+      "segundos": 26.568815702999927,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015634916258Z_recuperacion_comparativa"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.experimentos_robustez",
+        "--tipo",
+        "mobilenet",
+        "--split",
+        "test",
+        "--compilado",
+        "--modelo",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/mobilenet_etapa3_cpu/mobilenetv2_animales.keras"
+      ],
+      "segundos": 96.15113931499945,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015705416599Z_robustez_nueve"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.evaluar_recuperacion",
+        "--tipo",
+        "mobilenet",
+        "--split",
+        "test"
+      ],
+      "segundos": 71.90467094300038,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015837667143Z_recuperacion_comparativa"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.evaluar_recuperacion",
+        "--tipo",
+        "mobilenet",
+        "--split",
+        "test",
+        "--ranking-completo"
+      ],
+      "segundos": 27.338858449998952,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T015949563056Z_recuperacion_comparativa"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.calibrar_interfaz",
+        "--tipo",
+        "mobilenet"
+      ],
+      "segundos": 20.75733266000134,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T020036005904Z_calibracion_interfaz_mobilenet"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.casos_defensa",
+        "--robustez",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T002821332031Z_robustez_nueve"
+      ],
+      "segundos": 21.255905608999456,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/experimentos/20261209T020044164970Z_casos_defensa"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.exportar_resultados",
+        "--entrenamiento",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/mobilenet_etapa3_cpu",
+        "--evaluacion",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_evaluacion_mobilenet_test",
+        "--embeddings",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet",
+        "--zip",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/AnimalLens_resultados_CPU_99aba8b899bc.zip"
+      ],
+      "segundos": 5.914958516001207,
+      "salida": "Paquete terminado: /home/fabri/Proyectos/Machine-Learning/experimentos/AnimalLens_resultados_CPU_99aba8b899bc.zip; 35 archivos. Sin fotografías ni credenciales."
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.importar_resultados",
+        "--zip",
+        "/home/fabri/Proyectos/Machine-Learning/experimentos/AnimalLens_resultados_CPU_99aba8b899bc.zip"
+      ],
+      "segundos": 7.245183647999511,
+      "salida": "Paquete importado: /home/fabri/Proyectos/Machine-Learning/experimentos/20261209T020106835431Z_importado_mobilenet. Reinicie Streamlit si lo activó."
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.resumir_etapa3"
+      ],
+      "segundos": 0.4980356420001044,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/docs/resultados/etapa3/resumen_etapa3.json"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.figuras_etapa3"
+      ],
+      "segundos": 2.769296463000501,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/docs/resultados/etapa3"
+    },
+    {
+      "comando": [
+        "-m",
+        "scripts.auditoria_cientifica"
+      ],
+      "segundos": 1.8901979429992934,
+      "salida": "/home/fabri/Proyectos/Machine-Learning/docs/resultados/etapa3/auditoria_cientifica.json"
+    }
+  ]
+}

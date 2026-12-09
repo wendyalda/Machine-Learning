@@ -18,3 +18,21 @@ env/
 # Archivos de sistema operativo
 .DS_Store
 Thumbs.db
+
+# Artefactos nuevos, corpus locales y credenciales; los originales siguen en Git.
+experimentos/
+*.npz
+*.npy
+*.onnx
+*.tflite
+*.ckpt
+modelos/mobilenet*
+modelos/*nuevo*.joblib
+datos/ood/
+.streamlit/secrets.toml
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+datos/recursos_locales.json
+datos/recursos_locales.json.tmp

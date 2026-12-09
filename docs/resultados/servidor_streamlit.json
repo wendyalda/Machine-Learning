@@ -1,0 +1,96 @@
+{
+  "host": "127.0.0.1",
+  "protocolo": "agent API Streamlit 1.68.0; uploads verificados en AppTest",
+  "verificaciones": [
+    {
+      "page": "",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "supervisado",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "supervisado",
+      "section": "Arquitectura",
+      "status": "ready"
+    },
+    {
+      "page": "supervisado",
+      "section": "Entrenamiento",
+      "status": "ready"
+    },
+    {
+      "page": "supervisado",
+      "section": "Evaluación",
+      "status": "ready"
+    },
+    {
+      "page": "supervisado",
+      "section": "Comparación",
+      "status": "ready"
+    },
+    {
+      "page": "explorador",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "explorador",
+      "dimensions": 3,
+      "status": "ready"
+    },
+    {
+      "page": "agrupamiento",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "explicabilidad",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "robustez",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "similitud",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "similitud",
+      "action": "100 consultas val",
+      "status": "ready"
+    },
+    {
+      "page": "desconocidos",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "diagnostico",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "resultados",
+      "status": "ready",
+      "exceptions": []
+    },
+    {
+      "page": "agrupamiento",
+      "action": "ajuste K-Means/DBSCAN/HDBSCAN en 200 train",
+      "status": "ready"
+    },
+    {
+      "page": "explorador",
+      "action": "visualizar DBSCAN nuevo",
+      "status": "ready"
+    }
+  ]
+}

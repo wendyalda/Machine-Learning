@@ -1,0 +1,31 @@
+{
+  "espacio": "PCA65",
+  "referencia": "08355a977c77c41939cb205c4d5ab8bb80ea6e5ed28b5d319e2c1f0a28d16845",
+  "pca_sha256": "df46483eaa030e6110c560c3443fc9e1c12ba3e631ce6ab5eebcf237e2ee6e31",
+  "indicadores": {
+    "distancia_centroide": {
+      "indicador": "distancia_centroide",
+      "advertencia": 8.70319652557373,
+      "rechazo": 10.553146362304688,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "distancia_vecino": {
+      "indicador": "distancia_vecino",
+      "advertencia": 4.807629585266113,
+      "rechazo": 5.445438861846924,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+  "max_error_softmax_logits": 7.301568984985352e-07,
+  "particion_calibracion": "val",
+  "n": 2618,
+  "indicadores": {
+    "1-max_softmax": {
+      "indicador": "1-max_softmax",
+      "advertencia": 0.6879873275756836,
+      "rechazo": 0.739408403635025,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "entropia": {
+      "indicador": "entropia",
+      "advertencia": 1.8497186459021049,
+      "rechazo": 1.9886937332369596,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "energia": {
+      "indicador": "energia",
+      "advertencia": -2.332028099269218,
+      "rechazo": -2.181096801827981,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    }
+  },
+  "rechazo_ID_test": {
+    "1-max_softmax": 0.04583651642475172,
+    "entropia": 0.04354469060351413,
+    "energia": 0.04889228418640183
+  },
+  "test_ID_filas": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1",
+  "OOD_evaluado": false
+}

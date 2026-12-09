@@ -1,0 +1,81 @@
+{
+  "ejecuciones": {
+    "comparacion_modelos": "experimentos/20261209T015401880716Z_comparacion_final_modelos",
+    "evaluacion_mobilenet": "experimentos/etapa3_evaluacion_mobilenet_test",
+    "embeddings_mobilenet": "experimentos/etapa3_embeddings_mobilenet",
+    "clustering_mobilenet_pca": "experimentos/20261209T015407840343Z_features",
+    "clustering_mobilenet_original": "experimentos/20261209T015419417158Z_features",
+    "robustez_mobilenet": "experimentos/20261209T015705416599Z_robustez_nueve",
+    "recuperacion_mobilenet_top": "experimentos/20261209T015837667143Z_recuperacion_comparativa",
+    "recuperacion_mobilenet_map": "experimentos/20261209T015949563056Z_recuperacion_comparativa",
+    "recuperacion_cnn_top_test": "experimentos/20261209T015526448206Z_recuperacion_comparativa",
+    "recuperacion_cnn_map_test": "experimentos/20261209T015634916258Z_recuperacion_comparativa",
+    "robustez_cnn_test": "experimentos/20261209T015441981338Z_robustez_nueve",
+    "calibracion_interfaz_cnn": "experimentos/20261209T013355599214Z_calibracion_interfaz_cnn",
+    "calibracion_interfaz_mobilenet": "experimentos/20261209T020036005904Z_calibracion_interfaz_mobilenet",
+    "entrenamiento_mobilenet": "experimentos/mobilenet_etapa3_cpu"
+  },
+  "seleccion": {
+    "criterio": "menor val_loss entre mejores checkpoints de ambas fases",
+    "val_loss": {
+      "congelado": 0.16020752489566803,
+      "fine_tuning": 0.14649489521980286
+    },
+    "fase_elegida": "fine_tuning",
+    "test_consultado": false,
+    "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150"
+  },
+  "segundos_fit_acumulados": 2242.6796121240004,
+  "epocas": {
+    "historial_congelado": 11,
+    "historial_fine_tuning": 5
+  },
+  "comparacion": [
+    {
+      "Accuracy": 0.648968678380443,
+      "Precision_macro": 0.6244393249965945,
+      "Recall_macro": 0.6343865865479698,
+      "F1_macro": 0.6209140474755515,
+      "Precision_ponderada": 0.6706116918106875,
+      "Recall_ponderado": 0.648968678380443,
+      "F1_ponderado": 0.6515927420341063,
+      "Loss": 1.0216185355588363,
+      "tipo": "cnn",
+      "particion": "test",
+      "n": 2618,
+      "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1",
+      "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+      "parametros": 1423306,
+      "bytes_modelo": 17134490,
+      "bytes_tensores_pesos": 5693224,
+      "inferencia_ms_media": 5.257047219929518,
+      "inferencia_ms_mediana": 5.214849000367394,
+      "n_latencia": 100,
+      "protocolo_latencia": "tf.function batch1, tensor preparado, cinco warmups; mismas primeras cien identidades test"
+    },
+    {
+      "Accuracy": 0.9453781512605042,
+      "Precision_macro": 0.9388225673053434,
+      "Recall_macro": 0.9392662895724072,
+      "F1_macro": 0.93891738561508,
+      "Precision_ponderada": 0.9459611492400646,
+      "Recall_ponderado": 0.9453781512605042,
+      "F1_ponderado": 0.9455666421625922,
+      "Loss": 0.18597194400114106,
+      "tipo": "mobilenet",
+      "particion": "test",
+      "n": 2618,
+      "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1",
+      "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150",
+      "parametros": 2588490,
+      "bytes_modelo": 23149499,
+      "bytes_tensores_pesos": 10353960,
+      "inferencia_ms_media": 10.68368908998309,
+      "inferencia_ms_mediana": 10.940772000139987,
+      "n_latencia": 100,
+      "protocolo_latencia": "tf.function batch1, tensor preparado, cinco warmups; mismas primeras cien identidades test"
+    }
+  ],
+  "colab_ejecutado": false,
+  "OOD_estadistico_evaluado": false
+}

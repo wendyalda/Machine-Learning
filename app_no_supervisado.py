@@ -8,6 +8,8 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 from PIL import Image
+from modulos.config import DATOS_DIR, CLASES
+from modulos.datos import abrir_imagen, cargar_features
 
 from modulos.unsupervised_inference import UnsupervisedInference
 from modulos.visualizaciones_unsupervised import (
@@ -70,15 +72,15 @@ if menu == "🏠 Inicio & Planteamiento":
         
         #### **Flujo Metodológico Integrado:**
         1. **Extracción de Características (*Embeddings*):** Reducción de imágenes \\(128 \\times 128 \\times 3\\) a un vector denso de **256 características** utilizando la capa oculta `dense_2` de la CNN entrenada en el Avance 1.
-        2. **Reducción de Dimensionalidad (PCA):** Transformación lineal conservando el **95.00% de varianza explicada acumulada** con **65 componentes principales (`PC1`–`PC65`)**.
+        2. **Reducción de Dimensionalidad (PCA):** Transformación lineal conservando el **95,11% de varianza explicada acumulada** con **65 componentes principales (`PC1`–`PC65`)**.
         3. **Algoritmos de Agrupamiento:** Entrenamiento de **\\(K\\)-Means (k=10)**, **\\(K\\)-Means Codo (k=7)** y **Clustering Jerárquico Aglomerativo (Ward k=10)**.
         """)
         
     with col2:
         st.metric("Total de Imágenes Procesadas", "26,179")
-        st.metric("Varianza Retenida por PCA", "95.00% (65 PCs)")
-        st.metric("Mejor ARI (Ward Jerárquico)", "0.2280")
-        st.metric("Silhouette (K-Means k=7)", "0.1640")
+        st.metric("Varianza Retenida por PCA", "95,11% (65 PCs)")
+        st.metric("Mejor ARI (Ward Jerárquico)", "0.2284")
+        st.metric("Silhouette (K-Means k=7)", "0.1596")
 
 # ------------------------------------------------------------------------------
 # PESTAÑA 2: EXTRACCIÓN & PCA
@@ -87,7 +89,7 @@ elif menu == "📉 Extracción & PCA (95% Varianza)":
     st.title("📉 Extracción de Embeddings y Reducción Dimensional (PCA)")
     st.markdown("Análisis de las proyecciones espacio-vectoriales retenidas mediante la técnica PCA sobre las 256 características extraídas de la CNN.")
     
-    ruta_features = "datos/features_pca.csv"
+    ruta_features = DATOS_DIR / "features_pca.csv"
     
     if os.path.exists(ruta_features):
         df_feat = pd.read_csv(ruta_features)
@@ -98,11 +100,11 @@ elif menu == "📉 Extracción & PCA (95% Varianza)":
         tab_2d, tab_3d = st.tabs([" Visualización 2D (PC1 vs PC2)", " Visualización 3D (PC1, PC2, PC3)"])
         
         with tab_2d:
-            st.plotly_chart(graficar_scatter_2d(df_sample, color_by='etiqueta'), use_container_width=True)
+            st.plotly_chart(graficar_scatter_2d(df_sample, color_by='etiqueta'), width="stretch", alt="Proyección PCA de la muestra de imágenes por categoría.")
             st.caption("PC1 y PC2 acumulan el 35.75% de la varianza explicada total.")
             
         with tab_3d:
-            st.plotly_chart(graficar_scatter_3d(df_sample, color_by='etiqueta'), use_container_width=True)
+            st.plotly_chart(graficar_scatter_3d(df_sample, color_by='etiqueta'), width="stretch", alt="Proyección PCA de la muestra de imágenes por categoría.")
             st.caption("PC1, PC2 y PC3 acumulan el 46.45% de la varianza explicada total.")
     else:
         st.warning("⚠️ No se encontró el archivo `datos/features_pca.csv`. Asegúrate de haberlo copiado desde tu carpeta Drive.")
@@ -112,18 +114,18 @@ elif menu == "📉 Extracción & PCA (95% Varianza)":
 # ------------------------------------------------------------------------------
 elif menu == "📐 Método del Codo & Clústeres":
     st.title("📐 Heurística del Método del Codo (Elbow Method)")
-    st.markdown("Evaluación de la inercia intra-clúster para determinar el número óptimo de agrupaciones natural \\(k\\).")
+    st.markdown("Evaluación de la inercia intra-clúster para explorar un número de agrupaciones sugerido por la heurística \\(k\\).")
     
-    ruta_codo = "datos/metodo_codo.csv"
+    ruta_codo = DATOS_DIR / "metodo_codo.csv"
     if not os.path.exists(ruta_codo):
-        ruta_codo = "datos/metodos_codo.csv"
+        ruta_codo = DATOS_DIR / "metodos_codo.csv"
         
     if os.path.exists(ruta_codo):
         df_codo = pd.read_csv(ruta_codo)
         fig_codo = graficar_curva_codo_df(df_codo)
-        st.plotly_chart(fig_codo, use_container_width=True)
+        st.plotly_chart(fig_codo, width="stretch", alt="Inercia histórica según k; el codo sugiere k=7 como heurística.")
         
-        st.info("📌 **Conclusión del Codo:** La máxima distancia ortogonal a la curva sugiere una estructura de inflexión en **\\(k=7\\)** clústeres principales.")
+        st.info("📌 **Conclusión del Codo:** La máxima distancia ortogonal a la curva sugiere una posible inflexión en **\\(k=7\\)** clústeres principales.")
     else:
         st.warning("⚠️ No se encontró `datos/metodo_codo.csv`.")
 
@@ -138,21 +140,14 @@ elif menu == "📊 Métricas & Evaluación Comparativa":
     
     with col1:
         st.subheader("Muestreo Controlado (5,000 filas)")
-        df_comp = pd.DataFrame([
-            {"Algoritmo": "K-Means (k=10)", "Silhouette (↑)": 0.1390, "Davies-Bouldin (↓)": 1.6750, "ARI (↑)": 0.1840},
-            {"Algoritmo": "K-Means (k=7, Codo)", "Silhouette (↑)": 0.1640, "Davies-Bouldin (↓)": 1.6380, "ARI (↑)": 0.1710},
-            {"Algoritmo": "Jerárquico (Ward k=10)", "Silhouette (↑)": 0.0810, "Davies-Bouldin (↓)": 1.9660, "ARI (↑)": 0.2280},
-        ])
-        st.dataframe(df_comp, use_container_width=True)
-        
+        historico = pd.read_csv(DATOS_DIR / "metricas_clustering.csv")
+        df_comp = historico[historico["n"] == 5000]
+        st.dataframe(df_comp, width="stretch", alt="Métricas históricas sobre la misma muestra de cinco mil observaciones.")
+        st.caption("Registro histórico; no es una evaluación nueva ni una medición en prueba independiente.")
     with col2:
-        st.subheader("Evaluación K-Means (k=10) por Subconjuntos")
-        df_sub = pd.DataFrame([
-            {"Subconjunto": "Entrenamiento (Train)", "N": 20943, "Silhouette": 0.1380, "ARI": 0.1780, "NMI": 0.4020},
-            {"Subconjunto": "Validación (Val)", "N": 2618, "Silhouette": 0.1310, "ARI": 0.1690, "NMI": 0.3950},
-            {"Subconjunto": "Prueba (Test)", "N": 2618, "Silhouette": 0.1330, "ARI": 0.1670, "NMI": 0.3980},
-        ])
-        st.dataframe(df_sub, use_container_width=True)
+        st.subheader("K-Means k=10 por subconjunto")
+        df_sub = historico[historico["modelo"] == "K-Means k=10"]
+        st.dataframe(df_sub, width="stretch", alt="Métricas históricas K-Means k=10 identificadas por subconjunto.")
 
 # ------------------------------------------------------------------------------
 # PESTAÑA 5: INFERENCIA EN TIEMPO REAL
@@ -161,29 +156,27 @@ elif menu == "🔮 Inferencia No Supervisada en Tiempo Real":
     st.title("🔮 Asignación No Supervisada de Clústeres en Tiempo Real")
     st.markdown("Suba una imagen de un animal para extraer sus 256 características de la CNN, reducir por PCA (65 PCs) y asignarla a su clúster no supervisado.")
     
-    # Diccionario de interpretación semántica por clúster (basado en la matriz del informe)
-    INTERPRETACION_K10 = {
-        0: "Mamíferos de Granja (Vaca / Caballo / Oveja)",
-        1: "Feline & Canine Focus (Gato / Perro)",
-        2: "Super-clúster Heterogéneo (Ardilla / Gato / Perro)",
-        3: "Mariposa / Farfalla (Alta Pureza: 97.4%)",
-        4: "Elefante / Fauna silvestre",
-        5: "Gallina / Gallina (Alta Pureza: 98.7%)",
-        6: "Araña / Fondos de textura y rocas",
-        7: "Mascotas / Primeros planos de cabeza",
-        8: "Cuadrúpedos en pastizales abiertos",
-        9: "Fauna diversa / Fondos de vegetación densa"
-    }
-    
+    # La composición se calcula sobre train, sin perfiles semánticos inventados.
+    features = cargar_features()
+    composicion_train = features[features.conjunto == "train"].groupby("cluster_kmeans_10").etiqueta
+    INTERPRETACION_K10 = {}
+    for cluster, etiquetas in composicion_train:
+        counts = etiquetas.value_counts()
+        INTERPRETACION_K10[cluster] = f"Clase dominante train: {CLASES[int(counts.index[0])]} ({counts.iloc[0] / len(etiquetas):.1%}, n={len(etiquetas)})"
+
     archivo_img = st.file_uploader("Seleccione una imagen (JPG, PNG, JPEG)", type=["jpg", "jpeg", "png"])
     
     if archivo_img is not None:
-        img_pil = Image.open(archivo_img)
+        try:
+            img_pil = abrir_imagen(archivo_img)
+        except ValueError as e:
+            st.error(str(e))
+            st.stop()
         
         c1, c2 = st.columns(2)
         
         with c1:
-            st.image(img_pil, caption="Imagen de Entrada", use_container_width=True)
+            st.image(img_pil, caption="Imagen de Entrada", width="stretch", alt="Fotografía subida para asignar un clúster.")
             
         with c2:
             with st.spinner("Extrayendo 256 características de la CNN, aplicando PCA (65 PCs) e infiriendo clústeres..."):
@@ -204,6 +197,6 @@ elif menu == "🔮 Inferencia No Supervisada en Tiempo Real":
                 # Gráfico de distancias a todos los centroides
                 dist_array = res['distancias_todas'][0] if len(res['distancias_todas'].shape) > 1 else res['distancias_todas']
                 fig_dist = graficar_distancias_centroides(dist_array)
-                st.pyplot(fig_dist)
+                st.pyplot(fig_dist, alt="Distancias euclidianas de la imagen a los diez centroides K-Means.")
             else:
                 st.error("❌ Verifique que los modelos `modelo_cnn_animales.keras`, `pca_model.joblib` y `kmeans_model.joblib` estén guardados en la carpeta `modelos/`.")

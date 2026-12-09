@@ -1,0 +1,27 @@
+{
+  "ultima_epoca": 11,
+  "segundos_acumulados": 1477.3983899960003,
+  "callbacks": {
+    "early": {
+      "best": 0.16020752489566803,
+      "wait": 5,
+      "stopped_epoch": 10
+    },
+    "reduce": {
+      "best": 0.16020752489566803,
+      "wait": 1,
+      "cooldown_counter": 0
+    },
+    "checkpoint": {
+      "best": 0.16020752489566803
+    }
+  },
+  "logs": {
+    "accuracy": 0.9420331120491028,
+    "loss": 0.17079980671405792,
+    "val_accuracy": 0.9495798349380493,
+    "val_loss": 0.16874809563159943,
+    "learning_rate": 0.0002500000118743628
+  },
+  "limite_reanudacion": "Se restauran pesos, optimizador, época y callbacks; RNG/orden de tf.data no son equivalentes bit a bit tras una interrupción."
+}

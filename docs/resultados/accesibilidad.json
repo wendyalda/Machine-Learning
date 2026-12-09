@@ -1,0 +1,19 @@
+{
+  "alcance": "Verificación estática de etiquetas, alt y contraste configurado; no certificación WCAG ni inspección visual de navegador",
+  "contraste": {
+    "light": {
+      "texto_fondo": 14.598,
+      "texto_panel": 13.258,
+      "boton_blanco_primario": 5.473,
+      "enlace_fondo": 5.473
+    },
+    "dark": {
+      "texto_fondo": 15.34,
+      "texto_panel": 12.726,
+      "boton_blanco_primario": 5.473,
+      "enlace_fondo": 11.892
+    }
+  },
+  "elementos_con_alt": 45,
+  "incidencias": []
+}

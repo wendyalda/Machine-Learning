@@ -1,0 +1,43 @@
+{
+  "dataset": "/home/fabri/Proyectos/Machine-Learning/datos/animals10/raw-img",
+  "zip": {
+    "bytes": 614087302,
+    "sha256": "7cc26ac33a558a3c1e5ab536c1a29e597b48c197e7ed820eb83dc3721f4cfff6",
+    "md5": "ad6bbe93d4544a3a5d53dd075a4003b8"
+  },
+  "imagenes_fisicas": 26179,
+  "categorias": {
+    "cane": 4863,
+    "cavallo": 2623,
+    "elefante": 1446,
+    "farfalla": 2112,
+    "gallina": 3098,
+    "gatto": 1668,
+    "mucca": 1866,
+    "pecora": 1820,
+    "ragno": 4821,
+    "scoiattolo": 1862
+  },
+  "particiones": {
+    "train": {
+      "n": 20943,
+      "filas_sha256": "08355a977c77c41939cb205c4d5ab8bb80ea6e5ed28b5d319e2c1f0a28d16845"
+    },
+    "val": {
+      "n": 2618,
+      "filas_sha256": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1"
+    },
+    "test": {
+      "n": 2618,
+      "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1"
+    }
+  },
+  "faltantes": [],
+  "etiquetas_incorrectas": [],
+  "corruptas": [],
+  "archivos_sin_referencia": [],
+  "filas_con_contenido_duplicado": 0,
+  "grupos_duplicados": 0,
+  "grupos_duplicados_entre_particiones": 0,
+  "segundos_auditoria_imagenes": 10.081665882999914
+}

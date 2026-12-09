@@ -1,0 +1,2593 @@
+{
+  "criterio": "Primer acierto/error en la muestra val seed42; extremos de cambio en las 45 condiciones predefinidas; máximo número de categorías entre ocho vecinos con desempate por ruta; primer desacuerdo val.",
+  "cohorte_val_sha256": "34ab127af584bd8d3eef0786bbad7c897bab8a6eb251f9c4720cee756d25f5d6",
+  "modelo_cnn_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+  "modelo_mobile_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150",
+  "casos": [
+    {
+      "id": "correcta",
+      "ruta": "/content/animals10/raw-img/cane/OIP-j7bJZGXEkRW7bxmAkz9kjwHaHQ.jpeg",
+      "sha256": "735584d0cc0b3066579772ef35630bfb52942ff91eb693e14103b03ce1733e18",
+      "particion": "val",
+      "clase_real": "Perro",
+      "cnn": {
+        "prediccion": "Perro",
+        "max_softmax": 0.5194845199584961,
+        "correcta": true
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.4805154800415039,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 1.681830156577498,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -2.1021690087316096,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "distancia_centroide": {
+          "score": 4.876640796661377,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 3.5966994762420654,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-M6CQmTtfhbv1kFghQVorAgHaE0.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "6e6023216f0609304211148a2dd9c19fb31c1533c1cb9e39ace0208d854f098c",
+          "distancia": 0.27264726161956787,
+          "similitud_coseno": 0.7273527383804321
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/cane/OIP-uE5MlCoRBH08gYvc8VrYYAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "70905c078f80a3e9ca6ec021f19c45a585d7c7c9a00a8be329ed26cd073da881",
+          "distancia": 0.27438127994537354,
+          "similitud_coseno": 0.7256187200546265
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/elefante/eb31b10a2ff1063ed1584d05fb1d4e9fe777ead218ac104497f5c978a4eebdbd_640.jpg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "6fed798f12e881f94aef2b939cc47c8b6e3932497f4a05eadad6e55404d3903b",
+          "distancia": 0.2883528470993042,
+          "similitud_coseno": 0.7116471529006958
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-E-_CAJ9hHy_BZ4FRSq-bLAHaFS.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "1c3b6969b12234f288a3e412cea83e4ec565292d06cc2668ce60aad0c85c4cac",
+          "distancia": 0.3265753984451294,
+          "similitud_coseno": 0.6734246015548706
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/farfalla/OIP-j9bjKDaznBD1hvdxwrZSqwHaFj.jpeg",
+          "etiqueta": 3,
+          "conjunto": "train",
+          "sha256_imagen": "c0861b3a530b7f2c100808f606a416f126879901f0158ec1464155e92ee2a522",
+          "distancia": 0.3320302963256836,
+          "similitud_coseno": 0.6679697036743164
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/cavallo/OIP-u5myOAnI9X1wqWRnff5uSAHaEK.jpeg",
+          "etiqueta": 1,
+          "conjunto": "train",
+          "sha256_imagen": "e4ca1fd4f7897dc2fc296de03460ee62def409ab6a2151fc76fbb82fa62ab24f",
+          "distancia": 0.3341239094734192,
+          "similitud_coseno": 0.6658760905265808
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/cane/OIP-X8Niaon1kFWpYdCfS5ZFCAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "9931bc42c13fff693035e0637d5ac50b5c2c4ee22c1a75b7ede25b45b2656aab",
+          "distancia": 0.34086090326309204,
+          "similitud_coseno": 0.659139096736908
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-nR9Hw3Ypa5IIu6k7Q54BnQHaE7.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "5774607a813e0744e813a97465e71c61cabd7809563213c0822ec5fa2c2cbd11",
+          "distancia": 0.3410422205924988,
+          "similitud_coseno": 0.6589577794075012
+        }
+      ],
+      "categorias_vecinos": 5,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.26666666666666666,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 0.5,
+            "original": 0,
+            "transformada": 9,
+            "caida_confianza": 0.31514589488506317
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.25,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.22055691480636597
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.5,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.4576670788228512
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 0,
+            "transformada": 2,
+            "caida_confianza": 0.4186556935310364
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.36702969670295715
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.5141790886409581
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 30.0,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.21465006470680237
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 0,
+            "transformada": 9,
+            "caida_confianza": 0.13761138916015625
+          },
+          {
+            "transformacion": "Ruido gaussiano",
+            "nivel": 40.0,
+            "original": 0,
+            "transformada": 3,
+            "caida_confianza": 0.40363436937332153
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 0.5,
+            "original": 0,
+            "transformada": 2,
+            "caida_confianza": 0.25973692536354065
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 0.75,
+            "original": 0,
+            "transformada": 2,
+            "caida_confianza": 0.3413679003715515
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 0,
+            "transformada": 2,
+            "caida_confianza": 0.3539990037679672
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.0,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 6.224079927518414e-07,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -15.46014884456917,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 19.14641571044922,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "distancia_vecino": {
+          "score": 7.90778923034668,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Perro",
+        "max_softmax": 1.0,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Perro",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/correcta_cnn_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Perro",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/correcta_mobilenet_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "incorrecta",
+      "ruta": "/content/animals10/raw-img/cane/OIP-AGBalGzTuw1TJPkb6UUclQHaGf.jpeg",
+      "sha256": "9ddb61cc3bda74574e0c90a8377304b149e58f6487da1dbe577276cd1c144d68",
+      "particion": "val",
+      "clase_real": "Perro",
+      "cnn": {
+        "prediccion": "Gallina",
+        "max_softmax": 0.2956595718860626,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.7043404281139374,
+          "estado": "Predicción incierta"
+        },
+        "entropia": {
+          "score": 1.8466962364049,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -2.32961622999205,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 5.047181129455566,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.795881986618042,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/cane/OIP-UWqb7BWL32dkoVaMLn1jawHaLH.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4da18b0915d3abad6ca1911ead14daee3b6a728c1108256fbf6ed5a471d39b24",
+          "distancia": 0.17097944021224976,
+          "similitud_coseno": 0.8290205597877502
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-_P4KU9ivNmV6rhWEHiZFDwHaE9.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c73ae4208576fd07afb4a5331f49e42878f09b71c2034d9e76aefb41bb7b57ab",
+          "distancia": 0.18852335214614868,
+          "similitud_coseno": 0.8114766478538513
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-GZzqGTszU-pv-hH-XGML8wHaFj.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "411f25a4dac60cbfb108e6a7805155936c92e1a83553c89d344be582205043f7",
+          "distancia": 0.2059209942817688,
+          "similitud_coseno": 0.7940790057182312
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/cane/OIP-awU-oKMi3tTuRbPTxwBFaAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4a49b0873b4c6cab6a6b19b18c0b40853632cd46a5ca80f69f22ef26802f14b4",
+          "distancia": 0.20935457944869995,
+          "similitud_coseno": 0.7906454205513
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-v9-r0dP8I1_HQB7BjOuQgAHaE8.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "ecc4ab3af0757cc22d0ea499f4bf2bfa03ce4afea8336d9c17c066a28ca6bf70",
+          "distancia": 0.21305382251739502,
+          "similitud_coseno": 0.786946177482605
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Armg22txVuAYODp_PMIHyQHaGu.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c7300231a82e7e26ffce089ea86f27d8a57ee015860c41c04953c994b7dc3747",
+          "distancia": 0.21763157844543457,
+          "similitud_coseno": 0.7823684215545654
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-6mUUirKvnesU3k0B7KjS9AHaHN.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "5aa0f4990e6a285cb8240d43ce36846dcdbbde543860903462ba9c0ba7bad9d5",
+          "distancia": 0.22410088777542114,
+          "similitud_coseno": 0.7758991122245789
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-VUJjBhXN5Dksi5-B6Q3vRwHaFi.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "9df352ebe13e62c496dc406f987c32540aeb89f4e245a83437173ff8dd8972ca",
+          "distancia": 0.23406624794006348,
+          "similitud_coseno": 0.7659337520599365
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.4222222222222222,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.12296317517757416
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1933295801281929
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.20812126994132996
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11531071364879608
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21590140461921692
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 15.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.15741583704948425
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.17579642683267593
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2938912831014022
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.29555929516936885
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2952371000137646
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.19592535495758057
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21099887788295746
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.23146965354681015
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1664431244134903
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.1340189129114151
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.75,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11106525361537933
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.23124141246080399
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2948060392518528
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2946091137127951
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.07545280456542969,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.3073110717343221,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -6.366139839668413,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 16.020700454711914,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 11.713936805725098,
+          "estado": "Posible imagen fuera de distribución"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Perro",
+        "max_softmax": 0.9245480298995972,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Perro",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/incorrecta_cnn_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Gallina",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/incorrecta_cnn_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Perro",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/incorrecta_mobilenet_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "sensible",
+      "ruta": "/content/animals10/raw-img/mucca/OIP-Y3drz-itLFrVKBuSncBZbgHaEK.jpeg",
+      "sha256": "3e83d17b778280dfd4d69e0ed539b9994cc9fce538309aa2fbff9d447d8dfb06",
+      "particion": "val",
+      "clase_real": "Vaca",
+      "cnn": {
+        "prediccion": "Elefante",
+        "max_softmax": 0.31941652297973633,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.6805834770202637,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 1.3970223139493723,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -4.491664722588123,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 6.13841438293457,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 3.4090499877929688,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/cavallo/OIP-RqG4Po1v5T8LSGOhSh1rEQHaEo.jpeg",
+          "etiqueta": 1,
+          "conjunto": "train",
+          "sha256_imagen": "29462c98b3838d8372eb6f9f3c164660cbe1a7303bef71dfd1f4780a918b9f9f",
+          "distancia": 0.058946967124938965,
+          "similitud_coseno": 0.941053032875061
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/cavallo/OIP--bZauzMFiEWbhnpLCGo91AHaFj.jpeg",
+          "etiqueta": 1,
+          "conjunto": "train",
+          "sha256_imagen": "675a3bde0c13aef57bbd81ee34c58ee1e8f24990f44b3f1246f2efd6fc102c0d",
+          "distancia": 0.0773969292640686,
+          "similitud_coseno": 0.9226030707359314
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/elefante/OIP-bP0EO_jLKReKknJHeO3KNAHaFj.jpeg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "1f5c5141c426198a021d5bebe75923d0685aa64620b68544780a67c1429ffc35",
+          "distancia": 0.08550488948822021,
+          "similitud_coseno": 0.9144951105117798
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/elefante/OIP-Zw7kOwinhlE9mol5L4SJJQHaEo.jpeg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "1c59fb7468fa9993452b2622b4cea794c221081421b116facabb3a48bce020fb",
+          "distancia": 0.09171426296234131,
+          "similitud_coseno": 0.9082857370376587
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/elefante/ea34b0062cf4093ed1584d05fb1d4e9fe777ead218ac104497f5c978a4efbcb0_640.jpg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "6f5d39370f9b5f3139798e79bf2313c73c567d55573ed6e2dddb2f21f239f7b7",
+          "distancia": 0.09231126308441162,
+          "similitud_coseno": 0.9076887369155884
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/elefante/OIP-TkHwzq7FjHPhdJ1h6cCr2AHaF7.jpeg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "ef18920fbad621c0abd352be20d3d185300cd7fd221ec44c98013a7438ed43cb",
+          "distancia": 0.09249454736709595,
+          "similitud_coseno": 0.907505452632904
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/elefante/OIP-u-bCgASp2p6afqkuTWfLbQHaE8.jpeg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "482acba115a83a0b5f5c7b463a6dcb6e429c563fbbf264b4987622d92bbb2161",
+          "distancia": 0.09308171272277832,
+          "similitud_coseno": 0.9069182872772217
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-YaG-7zWoe_kY8_E5JDS5BgHaEK.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "b10bff014f0c43823e26b9d26a0ff416a64d83c07cca278eeb00b31645702888",
+          "distancia": 0.09653788805007935,
+          "similitud_coseno": 0.9034621119499207
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.6,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 0.5,
+            "original": 2,
+            "transformada": 7,
+            "caida_confianza": 0.1444750875234604
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 0.75,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.09377934038639069
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.75,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.062243908643722534
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.014811962842941284
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": -0.0016430318355560303
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": -30.0,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.27281416207551956
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": -15.0,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.2180718630552292
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 15.0,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.08891923725605011
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 30.0,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.16769914329051971
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 1.0,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.24286769330501556
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 2,
+            "transformada": 0,
+            "caida_confianza": 0.3129868255928159
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 2,
+            "transformada": 0,
+            "caida_confianza": 0.3181938106426969
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 2,
+            "transformada": 0,
+            "caida_confianza": 0.31730527826584876
+          },
+          {
+            "transformacion": "Ruido gaussiano",
+            "nivel": 40.0,
+            "original": 2,
+            "transformada": 7,
+            "caida_confianza": 0.11411681771278381
+          },
+          {
+            "transformacion": "Compresión JPEG",
+            "nivel": 20.0,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.07476827502250671
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.06796401739120483
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.011396348476409912
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.2801123484969139
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.1907276064157486
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 0.25,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.06135183572769165
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 0.5,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.11367523670196533
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 0.75,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.16957274079322815
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 2,
+            "transformada": 6,
+            "caida_confianza": 0.18200363218784332
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.75,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.21557807177305222
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.5,
+            "original": 2,
+            "transformada": 1,
+            "caida_confianza": 0.2693062834441662
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 2,
+            "transformada": 0,
+            "caida_confianza": 0.31614828458987176
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 2,
+            "transformada": 0,
+            "caida_confianza": 0.3151589329354465
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.02986961603164673,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.16031185470233553,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -7.471031451264587,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 9.5825834274292,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 6.629883766174316,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Vaca",
+        "max_softmax": 0.9701302647590637,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Elefante",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/sensible_cnn_clase2.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Vaca",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/sensible_cnn_clase6.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Vaca",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/sensible_mobilenet_clase6.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "estable",
+      "ruta": "/content/animals10/raw-img/gallina/OIP-YozOq8CIzAcAClQtBmvzwgHaHe.jpeg",
+      "sha256": "b71e29ef44e14935459c97e4a87417816a9c5796173185dc3d73f5f370fb8a7e",
+      "particion": "val",
+      "clase_real": "Gallina",
+      "cnn": {
+        "prediccion": "Gallina",
+        "max_softmax": 0.9998108744621277,
+        "correcta": true
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.00018912553787231445,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.0020697943905323432,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -9.434940697710385,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 8.19642162322998,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 4.020912170410156,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-eNw4dtklscrPEObwWCi4NQHaI4.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "9109b05b640e0b68d05a7955fe907bb49bc2e63e22a84130bb8a48c68513616d",
+          "distancia": 0.028237998485565186,
+          "similitud_coseno": 0.9717620015144348
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-OjfcrBeDKaReb1qnZfQm5wHaJy.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "8f1966b44c1bf6d556a2752c0ea6ba0c25f5643798ae7a28db64ba1bfa985066",
+          "distancia": 0.0433921217918396,
+          "similitud_coseno": 0.9566078782081604
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-kgfAY-rA9pHK8coLXZGT9QDiEs.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "8ccc14f1e0981c5c305714c02b935acf6c3ba634fb6914e37fa8ade2ab73ca0e",
+          "distancia": 0.06018412113189697,
+          "similitud_coseno": 0.939815878868103
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-g0-jdHRq_lNGTgc09RggfwHaLH.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "09beb4038979ab6001b8b08bae9980a7453aa47945b71266efdcfade680a0223",
+          "distancia": 0.08167010545730591,
+          "similitud_coseno": 0.9183298945426941
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-wEHOGvllck7ztqFDrSdW-gHaHb.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "a92d221db113227dd6d18ad73f827c34a2a1f011e494314ece3495af4660ec86",
+          "distancia": 0.0843285322189331,
+          "similitud_coseno": 0.9156714677810669
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-V4wvKYYCiVhPG-CS9fPmMgHaFU.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "3a226a80d5e7423f814689eb93dd1252dfe66d4e7937c16b9bdbf44d04735c56",
+          "distancia": 0.0849568247795105,
+          "similitud_coseno": 0.9150431752204895
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Qt1QA5Ih4M8nSQ1oWbycTgHaEX.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "b050217e6f9d1132f0610752b4137f6c25aaa644282f9e6c321aa3d63ce87a60",
+          "distancia": 0.09123373031616211,
+          "similitud_coseno": 0.9087662696838379
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/gallina/683.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "4d0f63b12a070a292f0f32bbaa613104f38ef5b5fbc70d70b3c8d45b08ff79b9",
+          "distancia": 0.09155964851379395,
+          "similitud_coseno": 0.908440351486206
+        }
+      ],
+      "categorias_vecinos": 1,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.0,
+        "cambios": []
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.0,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 2.5070908164998736e-07,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -18.968709958936362,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 7.987748622894287,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 3.4110629558563232,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Gallina",
+        "max_softmax": 1.0,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Gallina",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/estable_cnn_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Gallina",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/estable_mobilenet_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "vecinos_mixtos",
+      "ruta": "/content/animals10/raw-img/elefante/e83db30d2ef7083ed1584d05fb1d4e9fe777ead218ac104497f5c978a4efb4bb_640.jpg",
+      "sha256": "855dfb1b11b283e86b87a5d3f1d92e4aed2b2bab10763287312576265f449e76",
+      "particion": "val",
+      "clase_real": "Elefante",
+      "cnn": {
+        "prediccion": "Oveja",
+        "max_softmax": 0.2170964777469635,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.7829035222530365,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "entropia": {
+          "score": 2.1099398444613495,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "energia": {
+          "score": -2.194304207356125,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "distancia_centroide": {
+          "score": 3.3091020584106445,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.1511006355285645,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-7HEJdvGUI9VUVJBkESHoHQHaFj.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "704c12fe0b8605a61203c5d9ebeb33026c7204c8ea117d8d7380c677ae844c2e",
+          "distancia": 0.12520360946655273,
+          "similitud_coseno": 0.8747963905334473
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Td0wJcAIFqJ6bCOBO2d6-gHaFj.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "10b0568c3378b6752c6d6e050a3fda4ab33ceff3fa70993b79a695fcae5db549",
+          "distancia": 0.12957268953323364,
+          "similitud_coseno": 0.8704273104667664
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/ragno/OIP-LK7d86__Q-rFlhlVdaPEHwHaHa.jpeg",
+          "etiqueta": 8,
+          "conjunto": "train",
+          "sha256_imagen": "d30dc82e5714e9491a020815569256801c30fcf6a1241f81e5b6773bdbd266a0",
+          "distancia": 0.13485747575759888,
+          "similitud_coseno": 0.8651425242424011
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/pecora/e837b90621f6083ed1584d05fb1d4e9fe777ead218ac104497f5c978a6eab2b0_640.jpg",
+          "etiqueta": 7,
+          "conjunto": "train",
+          "sha256_imagen": "0fdfad9551c9a67efb4a92f456a8fb8ef888a620ce4350e91b1aacf324fac198",
+          "distancia": 0.14310228824615479,
+          "similitud_coseno": 0.8568977117538452
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/elefante/e83db30d2cfc003ed1584d05fb1d4e9fe777ead218ac104497f5c978a4efb4bb_640.jpg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "671b81cdfe378c7d30082f27e7eea73f6ebf054748342b3e2b8ff77bfc5175ed",
+          "distancia": 0.14624899625778198,
+          "similitud_coseno": 0.853751003742218
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-xNIjuk2Vw6U5OeE2ahS_rQHaE8.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "c7eadcecf310648ed6a72b5814e3065a90123fa78adaf07bbb2f9171accfb11e",
+          "distancia": 0.14771103858947754,
+          "similitud_coseno": 0.8522889614105225
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/elefante/e83db70c28f3083ed1584d05fb1d4e9fe777ead218ac104497f5c978a4efb4bb_640.jpg",
+          "etiqueta": 2,
+          "conjunto": "train",
+          "sha256_imagen": "39fced338765efe4f38020f0886489f69797f3c498f789e827ae5b2494a95dba",
+          "distancia": 0.1479896903038025,
+          "similitud_coseno": 0.8520103096961975
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-PpxmRKqgTxIGYn1rq8MdxAHaGG.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "f43954fa7f1d86a8c2f46b85b73a21a3c04cf13bb4014db06f66c1acc7aa8696",
+          "distancia": 0.15622478723526,
+          "similitud_coseno": 0.84377521276474
+        }
+      ],
+      "categorias_vecinos": 6,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.4222222222222222,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 0.5,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": -0.011343047022819519
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 0.75,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": -0.05035248398780823
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": -0.05591386556625366
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 7,
+            "transformada": 3,
+            "caida_confianza": 0.016687318682670593
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": -30.0,
+            "original": 7,
+            "transformada": 4,
+            "caida_confianza": 0.11332783848047256
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": -15.0,
+            "original": 7,
+            "transformada": 8,
+            "caida_confianza": 0.06943678855895996
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.05294550955295563
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 7,
+            "transformada": 5,
+            "caida_confianza": 0.13578949123620987
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 7,
+            "transformada": 5,
+            "caida_confianza": 0.21583886595908552
+          },
+          {
+            "transformacion": "Ruido gaussiano",
+            "nivel": 10.0,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.03630000352859497
+          },
+          {
+            "transformacion": "Ruido gaussiano",
+            "nivel": 20.0,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.11473920196294785
+          },
+          {
+            "transformacion": "Ruido gaussiano",
+            "nivel": 40.0,
+            "original": 7,
+            "transformada": 8,
+            "caida_confianza": 0.16364649310708046
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.07949119806289673
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.10424548387527466
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.14457576721906662
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 7,
+            "transformada": 0,
+            "caida_confianza": 0.10192649066448212
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.05718959867954254
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 7,
+            "transformada": 9,
+            "caida_confianza": 0.08373458683490753
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 7,
+            "transformada": 5,
+            "caida_confianza": 0.21617982786847278
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.4790831208229065,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "entropia": {
+          "score": 0.9297822367468992,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "energia": {
+          "score": -5.328509651560925,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "distancia_centroide": {
+          "score": 17.240833282470703,
+          "estado": "Predicción incierta"
+        },
+        "distancia_vecino": {
+          "score": 10.896345138549805,
+          "estado": "Predicción incierta"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Elefante",
+        "max_softmax": 0.5209159255027771,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Elefante",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/vecinos_mixtos_cnn_clase2.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Oveja",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/vecinos_mixtos_cnn_clase7.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Elefante",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/vecinos_mixtos_mobilenet_clase2.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "gradcam",
+      "ruta": "/content/animals10/raw-img/cane/OIP-AGBalGzTuw1TJPkb6UUclQHaGf.jpeg",
+      "sha256": "9ddb61cc3bda74574e0c90a8377304b149e58f6487da1dbe577276cd1c144d68",
+      "particion": "val",
+      "clase_real": "Perro",
+      "cnn": {
+        "prediccion": "Gallina",
+        "max_softmax": 0.2956595718860626,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.7043404281139374,
+          "estado": "Predicción incierta"
+        },
+        "entropia": {
+          "score": 1.8466962364049,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -2.32961622999205,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 5.047181129455566,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.795881986618042,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/cane/OIP-UWqb7BWL32dkoVaMLn1jawHaLH.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4da18b0915d3abad6ca1911ead14daee3b6a728c1108256fbf6ed5a471d39b24",
+          "distancia": 0.17097944021224976,
+          "similitud_coseno": 0.8290205597877502
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-_P4KU9ivNmV6rhWEHiZFDwHaE9.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c73ae4208576fd07afb4a5331f49e42878f09b71c2034d9e76aefb41bb7b57ab",
+          "distancia": 0.18852335214614868,
+          "similitud_coseno": 0.8114766478538513
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-GZzqGTszU-pv-hH-XGML8wHaFj.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "411f25a4dac60cbfb108e6a7805155936c92e1a83553c89d344be582205043f7",
+          "distancia": 0.2059209942817688,
+          "similitud_coseno": 0.7940790057182312
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/cane/OIP-awU-oKMi3tTuRbPTxwBFaAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4a49b0873b4c6cab6a6b19b18c0b40853632cd46a5ca80f69f22ef26802f14b4",
+          "distancia": 0.20935457944869995,
+          "similitud_coseno": 0.7906454205513
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-v9-r0dP8I1_HQB7BjOuQgAHaE8.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "ecc4ab3af0757cc22d0ea499f4bf2bfa03ce4afea8336d9c17c066a28ca6bf70",
+          "distancia": 0.21305382251739502,
+          "similitud_coseno": 0.786946177482605
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Armg22txVuAYODp_PMIHyQHaGu.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c7300231a82e7e26ffce089ea86f27d8a57ee015860c41c04953c994b7dc3747",
+          "distancia": 0.21763157844543457,
+          "similitud_coseno": 0.7823684215545654
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-6mUUirKvnesU3k0B7KjS9AHaHN.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "5aa0f4990e6a285cb8240d43ce36846dcdbbde543860903462ba9c0ba7bad9d5",
+          "distancia": 0.22410088777542114,
+          "similitud_coseno": 0.7758991122245789
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-VUJjBhXN5Dksi5-B6Q3vRwHaFi.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "9df352ebe13e62c496dc406f987c32540aeb89f4e245a83437173ff8dd8972ca",
+          "distancia": 0.23406624794006348,
+          "similitud_coseno": 0.7659337520599365
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.4222222222222222,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.12296317517757416
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1933295801281929
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.20812126994132996
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11531071364879608
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21590140461921692
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 15.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.15741583704948425
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.17579642683267593
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2938912831014022
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.29555929516936885
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2952371000137646
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.19592535495758057
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21099887788295746
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.23146965354681015
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1664431244134903
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.1340189129114151
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.75,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11106525361537933
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.23124141246080399
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2948060392518528
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2946091137127951
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.07545280456542969,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.3073110717343221,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -6.366139839668413,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 16.020700454711914,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 11.713936805725098,
+          "estado": "Posible imagen fuera de distribución"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Perro",
+        "max_softmax": 0.9245480298995972,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Perro",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/gradcam_cnn_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Gallina",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/gradcam_cnn_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Perro",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/gradcam_mobilenet_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "desacuerdo_modelos",
+      "ruta": "/content/animals10/raw-img/cane/OIP-AGBalGzTuw1TJPkb6UUclQHaGf.jpeg",
+      "sha256": "9ddb61cc3bda74574e0c90a8377304b149e58f6487da1dbe577276cd1c144d68",
+      "particion": "val",
+      "clase_real": "Perro",
+      "cnn": {
+        "prediccion": "Gallina",
+        "max_softmax": 0.2956595718860626,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.7043404281139374,
+          "estado": "Predicción incierta"
+        },
+        "entropia": {
+          "score": 1.8466962364049,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -2.32961622999205,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 5.047181129455566,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.795881986618042,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/cane/OIP-UWqb7BWL32dkoVaMLn1jawHaLH.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4da18b0915d3abad6ca1911ead14daee3b6a728c1108256fbf6ed5a471d39b24",
+          "distancia": 0.17097944021224976,
+          "similitud_coseno": 0.8290205597877502
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-_P4KU9ivNmV6rhWEHiZFDwHaE9.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c73ae4208576fd07afb4a5331f49e42878f09b71c2034d9e76aefb41bb7b57ab",
+          "distancia": 0.18852335214614868,
+          "similitud_coseno": 0.8114766478538513
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-GZzqGTszU-pv-hH-XGML8wHaFj.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "411f25a4dac60cbfb108e6a7805155936c92e1a83553c89d344be582205043f7",
+          "distancia": 0.2059209942817688,
+          "similitud_coseno": 0.7940790057182312
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/cane/OIP-awU-oKMi3tTuRbPTxwBFaAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4a49b0873b4c6cab6a6b19b18c0b40853632cd46a5ca80f69f22ef26802f14b4",
+          "distancia": 0.20935457944869995,
+          "similitud_coseno": 0.7906454205513
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-v9-r0dP8I1_HQB7BjOuQgAHaE8.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "ecc4ab3af0757cc22d0ea499f4bf2bfa03ce4afea8336d9c17c066a28ca6bf70",
+          "distancia": 0.21305382251739502,
+          "similitud_coseno": 0.786946177482605
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Armg22txVuAYODp_PMIHyQHaGu.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c7300231a82e7e26ffce089ea86f27d8a57ee015860c41c04953c994b7dc3747",
+          "distancia": 0.21763157844543457,
+          "similitud_coseno": 0.7823684215545654
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-6mUUirKvnesU3k0B7KjS9AHaHN.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "5aa0f4990e6a285cb8240d43ce36846dcdbbde543860903462ba9c0ba7bad9d5",
+          "distancia": 0.22410088777542114,
+          "similitud_coseno": 0.7758991122245789
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-VUJjBhXN5Dksi5-B6Q3vRwHaFi.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "9df352ebe13e62c496dc406f987c32540aeb89f4e245a83437173ff8dd8972ca",
+          "distancia": 0.23406624794006348,
+          "similitud_coseno": 0.7659337520599365
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.4222222222222222,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.12296317517757416
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1933295801281929
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.20812126994132996
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11531071364879608
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21590140461921692
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 15.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.15741583704948425
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.17579642683267593
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2938912831014022
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.29555929516936885
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2952371000137646
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.19592535495758057
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21099887788295746
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.23146965354681015
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1664431244134903
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.1340189129114151
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.75,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11106525361537933
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.23124141246080399
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2948060392518528
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2946091137127951
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.07545280456542969,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.3073110717343221,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -6.366139839668413,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 16.020700454711914,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 11.713936805725098,
+          "estado": "Posible imagen fuera de distribución"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Perro",
+        "max_softmax": 0.9245480298995972,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Perro",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/desacuerdo_modelos_cnn_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Gallina",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/desacuerdo_modelos_cnn_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Perro",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/desacuerdo_modelos_mobilenet_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "mobile_corrige_cnn",
+      "ruta": "/content/animals10/raw-img/cane/OIP-AGBalGzTuw1TJPkb6UUclQHaGf.jpeg",
+      "sha256": "9ddb61cc3bda74574e0c90a8377304b149e58f6487da1dbe577276cd1c144d68",
+      "particion": "val",
+      "clase_real": "Perro",
+      "cnn": {
+        "prediccion": "Gallina",
+        "max_softmax": 0.2956595718860626,
+        "correcta": false
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.7043404281139374,
+          "estado": "Predicción incierta"
+        },
+        "entropia": {
+          "score": 1.8466962364049,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -2.32961622999205,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 5.047181129455566,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.795881986618042,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/cane/OIP-UWqb7BWL32dkoVaMLn1jawHaLH.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4da18b0915d3abad6ca1911ead14daee3b6a728c1108256fbf6ed5a471d39b24",
+          "distancia": 0.17097944021224976,
+          "similitud_coseno": 0.8290205597877502
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-_P4KU9ivNmV6rhWEHiZFDwHaE9.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c73ae4208576fd07afb4a5331f49e42878f09b71c2034d9e76aefb41bb7b57ab",
+          "distancia": 0.18852335214614868,
+          "similitud_coseno": 0.8114766478538513
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-GZzqGTszU-pv-hH-XGML8wHaFj.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "411f25a4dac60cbfb108e6a7805155936c92e1a83553c89d344be582205043f7",
+          "distancia": 0.2059209942817688,
+          "similitud_coseno": 0.7940790057182312
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/cane/OIP-awU-oKMi3tTuRbPTxwBFaAHaFj.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "4a49b0873b4c6cab6a6b19b18c0b40853632cd46a5ca80f69f22ef26802f14b4",
+          "distancia": 0.20935457944869995,
+          "similitud_coseno": 0.7906454205513
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-v9-r0dP8I1_HQB7BjOuQgAHaE8.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "ecc4ab3af0757cc22d0ea499f4bf2bfa03ce4afea8336d9c17c066a28ca6bf70",
+          "distancia": 0.21305382251739502,
+          "similitud_coseno": 0.786946177482605
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/gallina/OIP-Armg22txVuAYODp_PMIHyQHaGu.jpeg",
+          "etiqueta": 4,
+          "conjunto": "train",
+          "sha256_imagen": "c7300231a82e7e26ffce089ea86f27d8a57ee015860c41c04953c994b7dc3747",
+          "distancia": 0.21763157844543457,
+          "similitud_coseno": 0.7823684215545654
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/scoiattolo/OIP-6mUUirKvnesU3k0B7KjS9AHaHN.jpeg",
+          "etiqueta": 9,
+          "conjunto": "train",
+          "sha256_imagen": "5aa0f4990e6a285cb8240d43ce36846dcdbbde543860903462ba9c0ba7bad9d5",
+          "distancia": 0.22410088777542114,
+          "similitud_coseno": 0.7758991122245789
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/cane/OIP-VUJjBhXN5Dksi5-B6Q3vRwHaFi.jpeg",
+          "etiqueta": 0,
+          "conjunto": "train",
+          "sha256_imagen": "9df352ebe13e62c496dc406f987c32540aeb89f4e245a83437173ff8dd8972ca",
+          "distancia": 0.23406624794006348,
+          "similitud_coseno": 0.7659337520599365
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Ejemplo seleccionado para ilustrar un comportamiento; no estima rendimiento general.",
+      "robustez": {
+        "n_condiciones": 45,
+        "tasa_cambio": 0.4222222222222222,
+        "cambios": [
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.12296317517757416
+          },
+          {
+            "transformacion": "Brillo",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1933295801281929
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.20812126994132996
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11531071364879608
+          },
+          {
+            "transformacion": "Contraste",
+            "nivel": 1.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21590140461921692
+          },
+          {
+            "transformacion": "Rotación",
+            "nivel": 15.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.15741583704948425
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.17579642683267593
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 2.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2938912831014022
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 3.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.29555929516936885
+          },
+          {
+            "transformacion": "Desenfoque",
+            "nivel": 5.0,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2952371000137646
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.05,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.19592535495758057
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.21099887788295746
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.2,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.23146965354681015
+          },
+          {
+            "transformacion": "Oclusión",
+            "nivel": 0.35,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.1664431244134903
+          },
+          {
+            "transformacion": "Escala de grises",
+            "nivel": 1.0,
+            "original": 4,
+            "transformada": 9,
+            "caida_confianza": 0.1340189129114151
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.75,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.11106525361537933
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.5,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.23124141246080399
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.25,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2948060392518528
+          },
+          {
+            "transformacion": "Resolución",
+            "nivel": 0.1,
+            "original": 4,
+            "transformada": 0,
+            "caida_confianza": 0.2946091137127951
+          }
+        ]
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.07545280456542969,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 0.3073110717343221,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -6.366139839668413,
+          "estado": "Predicción incierta"
+        },
+        "distancia_centroide": {
+          "score": 16.020700454711914,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 11.713936805725098,
+          "estado": "Posible imagen fuera de distribución"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Perro",
+        "max_softmax": 0.9245480298995972,
+        "correcta": true
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Perro",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/mobile_corrige_cnn_cnn_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "cnn",
+          "objetivo": "Gallina",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/mobile_corrige_cnn_cnn_clase4.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Perro",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/mobile_corrige_cnn_mobilenet_clase0.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    },
+    {
+      "id": "desconocida_experimental",
+      "ruta": "datos/ood/demostracion/cebra_commons.jpg",
+      "sha256": "332d15bb8cc3b730cf7e98f78db3763ec8f2100ddc9c4ad0246c290513553dbc",
+      "particion": "externa_demostracion",
+      "clase_real": "Cebra; categoría ausente de Animals-10",
+      "cnn": {
+        "prediccion": "Oveja",
+        "max_softmax": 0.6651464700698853,
+        "correcta": null
+      },
+      "incertidumbre_cnn": {
+        "1-max_softmax": {
+          "score": 0.33485352993011475,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "entropia": {
+          "score": 1.005388896521896,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "energia": {
+          "score": -3.0572007260160876,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_centroide": {
+          "score": 3.552389144897461,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 2.9648666381835938,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "vecinos": [
+        {
+          "ranking": 1,
+          "ruta": "/content/animals10/raw-img/pecora/OIP-NTwZMy6yNX_nycN4LuZxPgHaE8.jpeg",
+          "etiqueta": 7,
+          "conjunto": "train",
+          "sha256_imagen": "5b5f237f409a8a06ae823ba5cc75231023b75ed8c6101f9a64025c1d28d8bb3a",
+          "distancia": 0.16409724950790405,
+          "similitud_coseno": 0.835902750492096
+        },
+        {
+          "ranking": 2,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-cohSUfrnANuWwu5z9jgPIQHaE7.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "4740a4903e61a2d8acd77752facf3674342bb850303202c85d53bb04ce349419",
+          "distancia": 0.17188876867294312,
+          "similitud_coseno": 0.8281112313270569
+        },
+        {
+          "ranking": 3,
+          "ruta": "/content/animals10/raw-img/cavallo/OIP-Q4uJkJmmELe44gFqEewSgQHaFj.jpeg",
+          "etiqueta": 1,
+          "conjunto": "train",
+          "sha256_imagen": "585932f38b18184d3c1f3f0d9a3aa756ef4c596fb32785bdcd792f00ce1cf912",
+          "distancia": 0.17398673295974731,
+          "similitud_coseno": 0.8260132670402527
+        },
+        {
+          "ranking": 4,
+          "ruta": "/content/animals10/raw-img/pecora/ea37b90b2dfd063ed1584d05fb1d4e9fe777ead218ac104497f5c978a6e8b0b1_640.jpg",
+          "etiqueta": 7,
+          "conjunto": "train",
+          "sha256_imagen": "a218f65174c9491815bc5a006681f040f8d9a3fb12321bc5f86b91e1931eabbd",
+          "distancia": 0.1753130555152893,
+          "similitud_coseno": 0.8246869444847107
+        },
+        {
+          "ranking": 5,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-of1QCN0wBRcIfC1f8LIHswHaHa.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "858e69159d7aaa6d65d707b2361c62a22560a8b9e769dfa77e5e4fbe8e35cc1d",
+          "distancia": 0.17813849449157715,
+          "similitud_coseno": 0.8218615055084229
+        },
+        {
+          "ranking": 6,
+          "ruta": "/content/animals10/raw-img/mucca/OIP-NQJJQAdXn5McO6yYBP41BwHaE8.jpeg",
+          "etiqueta": 6,
+          "conjunto": "train",
+          "sha256_imagen": "a7d08202ac7e7ddd48938fa68dcca1ccb13923eb55e73fd51d5354763d2eff77",
+          "distancia": 0.18409007787704468,
+          "similitud_coseno": 0.8159099221229553
+        },
+        {
+          "ranking": 7,
+          "ruta": "/content/animals10/raw-img/pecora/OIP-KNRSKoh9xVq-SGzW7BtSYwHaEK.jpeg",
+          "etiqueta": 7,
+          "conjunto": "train",
+          "sha256_imagen": "3098661ef3eedf766c5669a0a99895ac965b9f449aa9823227a07adec970efd5",
+          "distancia": 0.18627536296844482,
+          "similitud_coseno": 0.8137246370315552
+        },
+        {
+          "ranking": 8,
+          "ruta": "/content/animals10/raw-img/pecora/OIP-gwB4LOq78ZFZR9oIDU2piAHaE8.jpeg",
+          "etiqueta": 7,
+          "conjunto": "train",
+          "sha256_imagen": "e4270e511b821befbb342262a7f00c0b924b0600b83e91296eaff8a1c969578b",
+          "distancia": 0.1870579719543457,
+          "similitud_coseno": 0.8129420280456543
+        }
+      ],
+      "categorias_vecinos": 3,
+      "interpretacion": "Cebra revisada visualmente; una sola demostración OOD, excluida de calibración/evaluación estadística. Un score compatible no la convierte en clase conocida.",
+      "atribucion": {
+        "ruta": "datos/ood/demostracion/cebra_commons.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Common_Zebra.jpg",
+        "revision_fuente": "https://commons.wikimedia.org/w/index.php?title=File:Common_Zebra.jpg&oldid=1248556590",
+        "archivo_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Common_Zebra.jpg",
+        "autor": "Queen Asali",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "332d15bb8cc3b730cf7e98f78db3763ec8f2100ddc9c4ad0246c290513553dbc",
+        "sha1_fuente": "cef17019744e51775acd963b0fff955dd2e25d31",
+        "uso": "Sólo demostración ilustrativa; excluido de calibración y evaluación estadística OOD",
+        "modificaciones": "Ninguna en el archivo guardado; la inferencia redimensiona a 128x128."
+      },
+      "incertidumbre_mobilenet": {
+        "1-max_softmax": {
+          "score": 0.7217729091644287,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "entropia": {
+          "score": 1.6286099739599416,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "energia": {
+          "score": -3.4087773127193657,
+          "estado": "Posible imagen fuera de distribución"
+        },
+        "distancia_centroide": {
+          "score": 15.929231643676758,
+          "estado": "Imagen compatible con las categorías conocidas"
+        },
+        "distancia_vecino": {
+          "score": 10.213258743286133,
+          "estado": "Imagen compatible con las categorías conocidas"
+        }
+      },
+      "mobilenet": {
+        "prediccion": "Gato",
+        "max_softmax": 0.27822625637054443,
+        "correcta": null
+      },
+      "gradcam": [
+        {
+          "modelo": "cnn",
+          "objetivo": "Oveja",
+          "capa": "conv2d_7",
+          "dimensiones": [
+            12,
+            12,
+            128
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/desconocida_experimental_cnn_clase7.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        },
+        {
+          "modelo": "mobilenet",
+          "objetivo": "Gato",
+          "capa": "Conv_1",
+          "dimensiones": [
+            4,
+            4,
+            1280
+          ],
+          "finito": true,
+          "sin_activaciones": false,
+          "overlay": "experimentos/20261209T020044164970Z_casos_defensa/desconocida_experimental_mobilenet_clase5.png",
+          "lectura": "Activaciones positivas para el logit elegido; no prueba causal ni segmentación validada."
+        }
+      ]
+    }
+  ]
+}

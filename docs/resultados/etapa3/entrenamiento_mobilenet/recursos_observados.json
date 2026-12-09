@@ -1,0 +1,10 @@
+{
+  "pid": 182180,
+  "VmHWM_kib": 2346696,
+  "VmRSS_kib": 2102884,
+  "Threads": 74,
+  "origen": "/proc/182180/status durante fine-tuning; pico observado hasta esta lectura, no m\u00e1ximo garantizado de toda la corrida",
+  "cpu": "AMD Ryzen 7 4800H",
+  "memoria_disponible_equipo_gib": 15,
+  "GPU_usada": false
+}

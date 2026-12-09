@@ -1,0 +1,31 @@
+{
+  "espacio": "mobilenet:pca:103D",
+  "referencia": "08355a977c77c41939cb205c4d5ab8bb80ea6e5ed28b5d319e2c1f0a28d16845",
+  "pca_sha256": "0630d3b17d3b75cc531c2cd9a2440a5d19f21db5f126e7e98f5689b5be8b2809",
+  "indicadores": {
+    "distancia_centroide": {
+      "indicador": "distancia_centroide",
+      "advertencia": 17.133468627929688,
+      "rechazo": 18.61719512939453,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    },
+    "distancia_vecino": {
+      "indicador": "distancia_vecino",
+      "advertencia": 10.742142677307129,
+      "rechazo": 11.517395973205566,
+      "n": 2618,
+      "huella_validacion": "a5266981f3d78a7bdb948da605b7c4fa2a8222ee406e110f44820d26612bfdc1",
+      "cuantiles": [
+        0.9,
+        0.95
+      ],
+      "fuente": "val-ID; sin validación con OOD"
+    }
+  }
+}

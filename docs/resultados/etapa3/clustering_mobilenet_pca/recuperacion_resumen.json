@@ -1,0 +1,11 @@
+{
+  "particion": "val",
+  "n": 300,
+  "k": 10,
+  "espacio": "mobilenet:pca:103D",
+  "metrica": "cosine",
+  "precision_at_k": 0.9476666666666667,
+  "recall_at_k": 0.0044720656134967845,
+  "mAP_at_k_truncada": 0.004408580267669751,
+  "consulta_ms_media": 12.890650470005008
+}

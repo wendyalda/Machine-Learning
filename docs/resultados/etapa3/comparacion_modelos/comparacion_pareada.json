@@ -1,0 +1,9 @@
+{
+  "n": 2618,
+  "corrige_CNN": 806,
+  "nuevos_errores_mobile": 30,
+  "ambos_correctos": 1669,
+  "ambos_incorrectos": 113,
+  "desacuerdos_clase": 904,
+  "McNemar_binomial_exacto_p": 4.6798029212581356e-197
+}

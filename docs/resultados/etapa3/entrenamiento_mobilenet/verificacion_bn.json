@@ -1,0 +1,266 @@
+{
+  "capas": [
+    {
+      "capa": "bn_Conv1",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "expanded_conv_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "expanded_conv_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_1_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_1_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_1_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_2_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_2_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_2_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_3_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_3_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_3_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_4_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_4_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_4_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_5_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_5_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_5_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_6_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_6_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_6_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_7_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_7_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_7_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_8_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_8_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_8_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_9_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_9_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_9_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_10_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_10_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_10_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_11_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_11_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_11_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_12_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_12_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_12_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_13_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_13_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_13_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_14_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_14_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_14_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_15_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_15_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_15_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_16_expand_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_16_depthwise_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "block_16_project_BN",
+      "congelada": true,
+      "pesos_identicos": true
+    },
+    {
+      "capa": "Conv_1_bn",
+      "congelada": true,
+      "pesos_identicos": true
+    }
+  ],
+  "n": 52,
+  "modelo_sha256": "99aba8b899bcb396a0d47e84e246bb52b869ea9492549b30c63aa598b833e150"
+}

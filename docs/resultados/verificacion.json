@@ -1,0 +1,27 @@
+{
+  "fecha_local": "2026-12-08",
+  "zona_horaria": "America/La_Paz",
+  "pytest": {
+    "comando": ".venv/bin/python -m pytest -q",
+    "aprobadas": 27,
+    "omitidas": 1,
+    "duracion_segundos": 27.15,
+    "omision": "Fotografías Animals-10 ausentes; Grad-CAM con foto real pendiente",
+    "advertencias": "3 FutureWarning de UMAP 0.5.7 / sklearn 1.6.1 sobre force_all_finite"
+  },
+  "tipos": {
+    "comando": ".venv/bin/ty check app.py app_pages modulos scripts app_supervisado.py app_no_supervisado.py",
+    "resultado": "All checks passed!"
+  },
+  "sintaxis": {
+    "comando": ".venv/bin/python -m compileall -q app.py app_pages modulos scripts tests",
+    "exit_code": 0
+  },
+  "git_diff_check": "sin incidencias",
+  "modelos_originales": "CNN SHA256 conservado; cuatro Joblib idénticos a sus blobs Git",
+  "streamlit": "Ver servidor_streamlit.json; todas las comprobaciones devolvieron ready",
+  "navegador_visual": "No inspeccionado; no se afirma validación visual completa",
+  "rama": "mejoras-machine-learning",
+  "push": false,
+  "merge": false
+}

@@ -1,0 +1,13 @@
+{
+  "ruta": "datos/ood/demostracion/cebra_commons.jpg",
+  "origen": "https://commons.wikimedia.org/wiki/File:Common_Zebra.jpg",
+  "revision_fuente": "https://commons.wikimedia.org/w/index.php?title=File:Common_Zebra.jpg&oldid=1248556590",
+  "archivo_original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Common_Zebra.jpg",
+  "autor": "Queen Asali",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sha256": "332d15bb8cc3b730cf7e98f78db3763ec8f2100ddc9c4ad0246c290513553dbc",
+  "sha1_fuente": "cef17019744e51775acd963b0fff955dd2e25d31",
+  "uso": "Sólo demostración ilustrativa; excluido de calibración y evaluación estadística OOD",
+  "modificaciones": "Ninguna en el archivo guardado; la inferencia redimensiona a 128x128."
+}

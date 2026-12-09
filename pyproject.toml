@@ -1,0 +1,26 @@
+[project]
+name = "animallens-ai"
+version = "0.1.0"
+description = "Laboratorio académico de inteligencia visual — UMSS Grupo 8"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "tensorflow==2.22.0", "keras==3.16.0", "scikit-learn==1.6.1",
+  "streamlit==1.68.0", "numpy==2.5.5", "pandas==3.1.2", "Pillow==13.0.0",
+  "joblib==1.6.0", "plotly==7.2.0", "matplotlib>=3.7", "seaborn>=0.12",
+  "umap-learn==0.5.7",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ty>=0.0.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["error::sklearn.exceptions.InconsistentVersionWarning"]
+
+[tool.ty.environment]
+python = "./.venv"
+
+[tool.ty.src]
+# Borrador del usuario previo a esta ampliación: se conserva sin modificar.
+exclude = ["modulos/gradcacm.py"]

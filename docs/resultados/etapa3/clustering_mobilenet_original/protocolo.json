@@ -1,0 +1,14 @@
+{
+  "semilla": 42,
+  "train_n": 5000,
+  "val_n": 300,
+  "train_filas_sha256": "d53c2949bbb551b92db8ed2c0d182ba0d6861c52aba32a67be1f223f77e84194",
+  "val_filas_sha256": "249a78ddca49161c9c45cd6f9b780b90a50aa9b3a6db2d630ce182ea852fb1b4",
+  "espacio_ajuste": "mobilenet:original:256D, euclidiano sin escalado adicional",
+  "carpeta_embeddings": "/home/fabri/Proyectos/Machine-Learning/experimentos/etapa3_embeddings_mobilenet",
+  "muestra_Ward_historica": true,
+  "espacio_comun_evaluacion_adicional": "PCA65 histórico sobre las mismas identidades; separado del espacio de ajuste",
+  "seleccion": "sensibilidad exploratoria en train/val; sin consulta de prueba",
+  "Ward_HDBSCAN": "transductivos, métricas sólo en muestra train; sin predict inventado",
+  "reproduccion_artefactos": {}
+}

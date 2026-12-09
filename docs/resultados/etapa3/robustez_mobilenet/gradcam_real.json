@@ -1,0 +1,47 @@
+{
+  "ruta": "/content/animals10/raw-img/gatto/1029.jpeg",
+  "casos": [
+    {
+      "transformacion": "Original",
+      "nivel": null,
+      "clase_objetivo": 5,
+      "capa": "Conv_1",
+      "dimensiones": [
+        4,
+        4,
+        1280
+      ],
+      "sin_activaciones": false,
+      "mapa_finito": true,
+      "max_error_probabilidades": 0.0
+    },
+    {
+      "transformacion": "Brillo",
+      "nivel": 0.5,
+      "clase_objetivo": 5,
+      "capa": "Conv_1",
+      "dimensiones": [
+        4,
+        4,
+        1280
+      ],
+      "sin_activaciones": false,
+      "mapa_finito": true,
+      "max_error_probabilidades": 0.0
+    },
+    {
+      "transformacion": "Oclusión",
+      "nivel": 0.2,
+      "clase_objetivo": 5,
+      "capa": "Conv_1",
+      "dimensiones": [
+        4,
+        4,
+        1280
+      ],
+      "sin_activaciones": false,
+      "mapa_finito": true,
+      "max_error_probabilidades": 0.0
+    }
+  ]
+}

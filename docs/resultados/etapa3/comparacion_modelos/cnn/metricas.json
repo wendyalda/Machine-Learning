@@ -1,0 +1,22 @@
+{
+  "Accuracy": 0.648968678380443,
+  "Precision_macro": 0.6244393249965945,
+  "Recall_macro": 0.6343865865479698,
+  "F1_macro": 0.6209140474755515,
+  "Precision_ponderada": 0.6706116918106875,
+  "Recall_ponderado": 0.648968678380443,
+  "F1_ponderado": 0.6515927420341063,
+  "Loss": 1.0216185355588363,
+  "tipo": "cnn",
+  "particion": "test",
+  "n": 2618,
+  "filas_sha256": "6b2569889df449242b51097de3bdfc09815bae8119ecaf714aee1d30fbcda5b1",
+  "modelo_sha256": "c3cc07a8ecb46d6b1e14ce8be412ac659bcc2f5a19599286595924883e7bca96",
+  "parametros": 1423306,
+  "bytes_modelo": 17134490,
+  "bytes_tensores_pesos": 5693224,
+  "inferencia_ms_media": 5.257047219929518,
+  "inferencia_ms_mediana": 5.214849000367394,
+  "n_latencia": 100,
+  "protocolo_latencia": "tf.function batch1, tensor preparado, cinco warmups; mismas primeras cien identidades test"
+}
