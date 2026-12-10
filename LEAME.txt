@@ -1,0 +1,14 @@
+=====================================================================
+    ANIMALLENS AI: LABORATORIO DE INVESTIGACION Y DIAGNOSTICO
+=====================================================================
+
+INSTRUCCIONES DE EJECUCIÓN:
+
+1. Opción 1 (Aplicación Interactiva en Tiempo Real):
+   Haga doble clic en el archivo "EJECUTAR_PROTOTIPO.bat". Se abrirá 
+   automáticamente la interfaz web en su navegador.
+
+2. Opción 2 (Visualización Directa de Resultados y Experimentos):
+   Haga doble clic en "Ver_Informe_Autonomo.html" para revisar todo el 
+   desarrollo experimental, visualizaciones Grad-CAM y métricas.
+=====================================================================
